@@ -1,0 +1,2242 @@
+[
+  {
+    "id": "8e1341ef-f8d2-4300-8ada-a950faeef1f2",
+    "name": "7-Zip",
+    "slug": "7-zip",
+    "vendor": "Igor Pavlov",
+    "category": "File Archiver & Utilities",
+    "status": "approved",
+    "risk_level": "low",
+    "license_type": "Open Source (LGPL)",
+    "description": "CÃ´ng cá»¥ nÃ©n vÃ  giáº£i nÃ©n tá»p tin mÃ£ nguá»n má» (ZIP, 7Z, TAR, RAR), thay tháº¿ chÃ­nh thá»©c cho WinRAR trÃªn toÃ n há» thá»ng Windows.",
+    "usage_notes": "LuÃ´n duy trÃ¬ phiÃªn báº£n >= 24.08 Äá» vÃ¡ cÃ¡c lá» há»ng xá»­ lÃ½ tá»p nÃ©n. Khuyáº¿n nghá» dÃ¹ng Äá»nh dáº¡ng 7z/AES-256 khi mÃ£ hÃ³a tá»p gá»­i ná»i bá».",
+    "allowed_departments": [
+      "All"
+    ],
+    "tags": [
+      "nen",
+      "giai nen",
+      "zip",
+      "rar",
+      "7z",
+      "archive",
+      "thay the winrar",
+      "utilities"
+    ],
+    "alternative_app_slugs": [],
+    "homepage_url": "https://www.7-zip.org",
+    "created_at": "2026-12-21T01:25:13.977313",
+    "updated_at": "2026-12-21T01:25:13.977314",
+    "versions": [
+      {
+        "version_constraint": ">= 24.08",
+        "os_platform": "windows",
+        "sha256_hash": "a1b2c3d4e5f60718293a4b5c6d7e8f90123456789abcdef0123456789abcdef0",
+        "publisher_signature": "CN=7-Zip Official MSI (Internal Repackaged Signed)",
+        "deploy_method": "gpo",
+        "install_command": "winget install --id 7zip.7zip --exact --silent",
+        "install_checklist": [
+          "Gá»¡ bá» WinRAR náº¿u Äang tá»n táº¡i trÃªn mÃ¡y tráº¡m.",
+          "Triá»n khai gÃ³i MSI 64-bit qua GPO hoáº·c Intune.",
+          "Kiá»m tra phiÃªn báº£n tá»i thiá»u >= 24.08 sau cÃ i Äáº·t."
+        ],
+        "security_configs": [
+          "Báº­t Mark-of-the-Web (PropagateZoneId) Äá» Windows Defender quÃ©t tá»p giáº£i nÃ©n tá»« Internet."
+        ],
+        "id": "ea299635-1c5e-46d4-a1dc-6672d072f269",
+        "app_id": "8e1341ef-f8d2-4300-8ada-a950faeef1f2",
+        "created_at": "2026-12-21T01:25:13.979708"
+      }
+    ],
+    "policy_mappings": [
+      {
+        "id": "7eca6095-e036-417b-806e-e9531fa4f387",
+        "policy_id": "deb696a4-965f-4c02-a1d6-6e9f34d7530d",
+        "policy_code": "IT-LIC-03",
+        "policy_title": "Quy Äá»nh Báº£n quyá»n Pháº§n má»m, MÃ£ nguá»n má» & Quáº£n lÃ½ Máº­t kháº©u",
+        "section_ref": "Äiá»u 1.1",
+        "requirement_summary": "7-Zip lÃ  pháº§n má»m thay tháº¿ báº¯t buá»c cho WinRAR trÃªn toÃ n bá» thiáº¿t bá» Windows.",
+        "is_mandatory": true
+      }
+    ]
+  },
+  {
+    "id": "4da558a9-b60a-4da8-9f22-69efd2bb3754",
+    "name": "Anaconda Distribution",
+    "slug": "anaconda-distribution",
+    "vendor": "Anaconda Inc.",
+    "category": "Computer Vision - Environment",
+    "status": "blocked",
+    "risk_level": "high",
+    "license_type": "Commercial Paid Required (>200 employees)",
+    "description": "Báº£n phÃ¢n phá»i Python/Conda thÆ°Æ¡ng máº¡i sá»­ dá»¥ng kÃªnh defaults cá»§a Anaconda Inc. Bá» cáº¥m cÃ i Äáº·t do yÃªu cáº§u mua báº£n quyá»n doanh nghiá»p tráº£ phÃ­.",
+    "usage_notes": "Bá» Cáº¤M (Blocked). ToÃ n bá» ká»¹ sÆ° AI/CV sá»­ dá»¥ng Miniforge (conda-forge) thay tháº¿.",
+    "allowed_departments": [],
+    "tags": [
+      "computer vision",
+      "cv",
+      "anaconda",
+      "conda",
+      "python",
+      "blocked",
+      "license risk"
+    ],
+    "alternative_app_slugs": [
+      "miniforge"
+    ],
+    "homepage_url": "https://www.anaconda.com",
+    "created_at": "2026-12-21T01:49:57.503720",
+    "updated_at": "2026-12-21T01:49:57.503720",
+    "versions": [
+      {
+        "version_constraint": "ALL VERSIONS BLOCKED",
+        "os_platform": "windows",
+        "sha256_hash": "",
+        "publisher_signature": "CN=Anaconda, Inc.",
+        "deploy_method": "gpo",
+        "install_command": "",
+        "install_checklist": [
+          "Gá»¡ cÃ i Äáº·t Anaconda Distribution vÃ  xÃ³a kÃªnh repo.anaconda.com khá»i .condarc.",
+          "Chuyá»n sang Miniforge3 (conda-forge)."
+        ],
+        "security_configs": [
+          "Cháº·n truy cáº­p táº£i gÃ³i tá»« repo.anaconda.com trÃªn Proxy náº¿u doanh nghiá»p khÃ´ng cÃ³ há»£p Äá»ng báº£n quyá»n."
+        ],
+        "id": "f384dab5-4854-4328-bb4c-18f6f432e19d",
+        "app_id": "4da558a9-b60a-4da8-9f22-69efd2bb3754",
+        "created_at": "2026-12-21T01:49:57.504815"
+      }
+    ],
+    "policy_mappings": [
+      {
+        "id": "ae600683-02ee-4dbd-b3ba-842962ec0057",
+        "policy_id": "cb1cfbbf-2763-4e35-83bd-28df018f94f2",
+        "policy_code": "IT-CV-05",
+        "policy_title": "Ná»i quy Triá»n khai CÃ´ng cá»¥ Computer Vision, GPU/CUDA & Báº£o máº­t Dá»¯ liá»u HÃ¬nh áº£nh",
+        "section_ref": "Äiá»u 1.2",
+        "requirement_summary": "Cáº¥m cÃ i Äáº·t Anaconda Distribution khÃ´ng báº£n quyá»n; báº¯t buá»c chuyá»n sang Miniforge.",
+        "is_mandatory": true
+      },
+      {
+        "id": "19b9e2e5-766d-4bd0-9962-8f30cfa6f92c",
+        "policy_id": "deb696a4-965f-4c02-a1d6-6e9f34d7530d",
+        "policy_code": "IT-LIC-03",
+        "policy_title": "Quy Äá»nh Báº£n quyá»n Pháº§n má»m, MÃ£ nguá»n má» & Quáº£n lÃ½ Máº­t kháº©u",
+        "section_ref": "Äiá»u 1.1",
+        "requirement_summary": "Cáº¥m sá»­ dá»¥ng gÃ³i miá»n phÃ­ chá» dÃ nh cho cÃ¡ nhÃ¢n trong mÃ´i trÆ°á»ng doanh nghiá»p.",
+        "is_mandatory": true
+      }
+    ]
+  },
+  {
+    "id": "d270a1c4-a175-47e7-9d9e-3ae7babed5b5",
+    "name": "AnyDesk",
+    "slug": "anydesk",
+    "vendor": "AnyDesk Software GmbH",
+    "category": "Remote Access",
+    "status": "blocked",
+    "risk_level": "critical",
+    "license_type": "Commercial / Unauthorized Remote Control",
+    "description": "CÃ´ng cá»¥ Äiá»u khiá»n mÃ¡y tÃ­nh tá»« xa vÆ°á»£t qua tÆ°á»ng lá»­a doanh nghiá»p, thÆ°á»ng bá» lá»£i dá»¥ng trong cÃ¡c cuá»c táº¥n cÃ´ng social engineering vÃ  xÃ¢m nháº­p máº¡ng.",
+    "usage_notes": "Bá» Cáº¤M TUYá»T Äá»I (Blocked). Khi cáº§n há» trá»£ tá»« xa, sá»­ dá»¥ng Microsoft Teams Screen Share hoáº·c cÃ´ng cá»¥ há» trá»£ chÃ­nh thá»©c cá»§a IT Helpdesk qua VPN ná»i bá».",
+    "allowed_departments": [],
+    "tags": [
+      "remote",
+      "dieu khien tu xa",
+      "anydesk",
+      "teamviewer",
+      "blocked",
+      "cam",
+      "security risk"
+    ],
+    "alternative_app_slugs": [],
+    "homepage_url": "https://anydesk.com",
+    "created_at": "2026-12-21T01:25:13.984406",
+    "updated_at": "2026-12-21T01:25:13.984407",
+    "versions": [
+      {
+        "version_constraint": "ALL VERSIONS BLOCKED",
+        "os_platform": "windows",
+        "sha256_hash": "",
+        "publisher_signature": "CN=AnyDesk Software GmbH",
+        "deploy_method": "gpo",
+        "install_command": "",
+        "install_checklist": [
+          "Cháº·n AnyDesk.exe táº¡i AppLocker/EDR vÃ  cháº·n tÃªn miá»n *.anydesk.com trÃªn Firewall."
+        ],
+        "security_configs": [
+          "Cáº£nh bÃ¡o SOC ngay láº­p tá»©c náº¿u phÃ¡t hiá»n tiáº¿n trÃ¬nh AnyDesk cháº¡y trÃªn thiáº¿t bá» Äáº§u cuá»i."
+        ],
+        "id": "3153969d-4f85-4015-a427-45686dedcc48",
+        "app_id": "d270a1c4-a175-47e7-9d9e-3ae7babed5b5",
+        "created_at": "2026-12-21T01:25:13.985108"
+      }
+    ],
+    "policy_mappings": [
+      {
+        "id": "e9adae5b-526d-435e-b1c4-64b65e61bfd6",
+        "policy_id": "75c3d084-cd8b-4333-8c97-395922c49175",
+        "policy_code": "IT-SEC-01",
+        "policy_title": "ChÃ­nh sÃ¡ch Quáº£n lÃ½ Danh má»¥c Pháº§n má»m Whitelist & Kiá»m soÃ¡t CÃ i Äáº·t",
+        "section_ref": "Äiá»u 2.2",
+        "requirement_summary": "Pháº§n má»m Äiá»u khiá»n tá»« xa ngoÃ i luá»ng bá» cáº¥m tuyá»t Äá»i vÃ  pháº£i gá»¡ bá» ngay.",
+        "is_mandatory": true
+      }
+    ]
+  },
+  {
+    "id": "0f5074c5-2f88-4153-8725-9db1d14e33bc",
+    "name": "Basler pylon Camera Software Suite",
+    "slug": "basler-pylon-sdk",
+    "vendor": "Basler AG",
+    "category": "Computer Vision - Camera & Sensor SDK",
+    "status": "conditional",
+    "risk_level": "medium",
+    "license_type": "Free (Basler EULA)",
+    "description": "Bá» SDK, GigE/USB3 driver vÃ  pylon Viewer cho camera cÃ´ng nghiá»p Basler trong cÃ¡c há» thá»ng kiá»m tra quang há»c tá»± Äá»ng (AOI / Machine Vision).",
+    "usage_notes": "CÃ³ Äiá»u kiá»n: yÃªu cáº§u cÃ i Äáº·t GigE Filter Driver qua IT Ops vÃ  tÃ¡ch máº¡ng camera cÃ´ng nghiá»p vÃ o VLAN riÃªng khÃ´ng ná»i trá»±c tiáº¿p Internet.",
+    "allowed_departments": [
+      "AI / Computer Vision",
+      "R&D",
+      "Engineering"
+    ],
+    "tags": [
+      "computer vision",
+      "cv",
+      "camera",
+      "industrial",
+      "basler",
+      "pylon",
+      "gige",
+      "aoi",
+      "machine vision",
+      "sdk"
+    ],
+    "alternative_app_slugs": [],
+    "homepage_url": "https://www.baslerweb.com/en/software/pylon/",
+    "created_at": "2026-12-21T01:49:57.512252",
+    "updated_at": "2026-12-21T01:49:57.512253",
+    "versions": [
+      {
+        "version_constraint": ">= 7.5.0",
+        "os_platform": "windows",
+        "sha256_hash": "1a2b3c4d5e6f708192a3b4c5d6e77500",
+        "publisher_signature": "CN=Basler AG, O=Basler AG, C=DE",
+        "deploy_method": "intune",
+        "install_command": "Basler_pylon_7.5.0_x64_setup.exe /quiet",
+        "install_checklist": [
+          "IT Ops triá»n khai gÃ³i cÃ i Äáº·t kÃ¨m GigE Vision Filter Driver.",
+          "Cáº¥u hÃ¬nh Jumbo Frames (MTU 9000) trÃªn card máº¡ng chuyÃªn dá»¥ng cho camera."
+        ],
+        "security_configs": [
+          "TÃ¡ch card máº¡ng GigE camera khá»i máº¡ng vÄn phÃ²ng chung (VLAN riÃªng)."
+        ],
+        "id": "0665fa19-c005-4297-a1c4-bbb4dcc4d385",
+        "app_id": "0f5074c5-2f88-4153-8725-9db1d14e33bc",
+        "created_at": "2026-12-21T01:49:57.512930"
+      }
+    ],
+    "policy_mappings": [
+      {
+        "id": "7669dcd6-0de7-4dae-ab10-d3a9d809f4a3",
+        "policy_id": "cb1cfbbf-2763-4e35-83bd-28df018f94f2",
+        "policy_code": "IT-CV-05",
+        "policy_title": "Ná»i quy Triá»n khai CÃ´ng cá»¥ Computer Vision, GPU/CUDA & Báº£o máº­t Dá»¯ liá»u HÃ¬nh áº£nh",
+        "section_ref": "Äiá»u 3.2",
+        "requirement_summary": "SDK camera cÃ´ng nghiá»p báº¯t buá»c triá»n khai qua IT Ops vÃ  tÃ¡ch VLAN GigE.",
+        "is_mandatory": true
+      }
+    ]
+  },
+  {
+    "id": "e43b72ff-3a80-4ecf-823f-b456bf03f178",
+    "name": "Bitwarden",
+    "slug": "bitwarden",
+    "vendor": "Bitwarden Inc.",
+    "category": "Security & Password Manager",
+    "status": "approved",
+    "risk_level": "low",
+    "license_type": "Enterprise Licensed",
+    "description": "TrÃ¬nh quáº£n lÃ½ máº­t kháº©u doanh nghiá»p mÃ£ hÃ³a Äáº§u cuá»i (Zero-Knowledge), há» trá»£ SSO vÃ  chia sáº» thÃ´ng tin ÄÄng nháº­p an toÃ n theo nhÃ³m.",
+    "usage_notes": "Báº¯t buá»c ÄÄng nháº­p báº±ng SSO cÃ´ng ty vÃ  báº­t 2FA. Cáº¥u hÃ¬nh tá»± Äá»ng khÃ³a Vault sau 15 phÃºt khÃ´ng hoáº¡t Äá»ng.",
+    "allowed_departments": [
+      "All"
+    ],
+    "tags": [
+      "password",
+      "mat khau",
+      "vault",
+      "security",
+      "2fa",
+      "mfa",
+      "bao mat"
+    ],
+    "alternative_app_slugs": [],
+    "homepage_url": "https://bitwarden.com",
+    "created_at": "2026-12-21T01:25:13.979340",
+    "updated_at": "2026-12-21T01:25:13.979341",
+    "versions": [
+      {
+        "version_constraint": ">= 2025.10.0",
+        "os_platform": "macos",
+        "sha256_hash": "c9f14ad29af22b0b4e41da31e868d57226121c84a87d9f8832c4d8d1b4e11944",
+        "publisher_signature": "Developer ID Application: 8bit Solutions LLC",
+        "deploy_method": "jamf",
+        "install_command": "brew install --cask bitwarden",
+        "install_checklist": [
+          "CÃ i Äáº·t qua Jamf Self Service.",
+          "KÃ­ch hoáº¡t Touch ID káº¿t há»£p Vault Timeout 15 phÃºt."
+        ],
+        "security_configs": [
+          "Báº¯t buá»c SSO cÃ´ng ty vÃ  MFA."
+        ],
+        "id": "f9920915-c039-4f7f-af67-e8f59fa1c00a",
+        "app_id": "e43b72ff-3a80-4ecf-823f-b456bf03f178",
+        "created_at": "2026-12-21T01:25:13.980350"
+      },
+      {
+        "version_constraint": ">= 2025.10.0",
+        "os_platform": "windows",
+        "sha256_hash": "b7e23ec29af22b0b4e41da31e868d57226121c84a87d9f8832c4d8d1b4e11902",
+        "publisher_signature": "CN=Bitwarden Inc., O=Bitwarden Inc., C=US",
+        "deploy_method": "intune",
+        "install_command": "winget install --id Bitwarden.Bitwarden --exact --silent",
+        "install_checklist": [
+          "CÃ i Äáº·t Bitwarden Desktop vÃ  Extension trÃ¬nh duyá»t Chrome/Edge tá»« kho chÃ­nh thá»©c.",
+          "ÄÄng nháº­p thÃ´ng qua Enterprise SSO (Login with SSO).",
+          "KÃ­ch hoáº¡t xÃ¡c thá»±c 2 bÆ°á»c (Authenticator App / Hardware Key)."
+        ],
+        "security_configs": [
+          "Thiáº¿t láº­p Vault Timeout = 15 phÃºt, hÃ nh Äá»ng = Lock.",
+          "Táº¯t tÃ­nh nÄng lÆ°u máº­t kháº©u máº·c Äá»nh cá»§a trÃ¬nh duyá»t web."
+        ],
+        "id": "a8606652-7c65-4982-b61c-6a6eb9c476da",
+        "app_id": "e43b72ff-3a80-4ecf-823f-b456bf03f178",
+        "created_at": "2026-12-21T01:25:13.980347"
+      }
+    ],
+    "policy_mappings": [
+      {
+        "id": "18e68f19-4ae9-4296-82f3-4983b2eb6225",
+        "policy_id": "deb696a4-965f-4c02-a1d6-6e9f34d7530d",
+        "policy_code": "IT-LIC-03",
+        "policy_title": "Quy Äá»nh Báº£n quyá»n Pháº§n má»m, MÃ£ nguá»n má» & Quáº£n lÃ½ Máº­t kháº©u",
+        "section_ref": "Äiá»u 2.1",
+        "requirement_summary": "Báº¯t buá»c sá»­ dá»¥ng Bitwarden Enterprise kÃ¨m MFA vÃ  SSO cho toÃ n bá» tÃ i khoáº£n cÃ´ng viá»c.",
+        "is_mandatory": true
+      }
+    ]
+  },
+  {
+    "id": "44cb0ae4-15b9-4981-aa1d-09d7e01151f2",
+    "name": "Bruno",
+    "slug": "bruno",
+    "vendor": "Bruno Open Source",
+    "category": "API Testing & Development",
+    "status": "approved",
+    "risk_level": "low",
+    "license_type": "Open Source (MIT)",
+    "description": "CÃ´ng cá»¥ kiá»m thá»­ REST/GraphQL API hoáº¡t Äá»ng hoÃ n toÃ n offline, lÆ°u collection dÆ°á»i dáº¡ng tá»p thuáº§n trong Git ná»i bá», khÃ´ng Äá»ng bá» ÄÃ¡m mÃ¢y bÃªn thá»© ba.",
+    "usage_notes": "Pháº§n má»m ÄÆ°á»£c khuyáº¿n nghá» Æ°u tiÃªn thay tháº¿ Postman Äá» ngÄn ngá»«a rÃ² rá» API Key/Token ra Cloud bÃªn ngoÃ i.",
+    "allowed_departments": [
+      "Engineering",
+      "QA",
+      "DevOps"
+    ],
+    "tags": [
+      "api",
+      "rest",
+      "graphql",
+      "http",
+      "postman alternative",
+      "offline",
+      "testing",
+      "bruno"
+    ],
+    "alternative_app_slugs": [],
+    "homepage_url": "https://www.usebruno.com",
+    "created_at": "2026-12-21T01:25:13.980794",
+    "updated_at": "2026-12-21T01:25:13.980795",
+    "versions": [
+      {
+        "version_constraint": ">= 1.34.0",
+        "os_platform": "windows",
+        "sha256_hash": "f0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcde",
+        "publisher_signature": "CN=Bruno Software",
+        "deploy_method": "winget",
+        "install_command": "winget install --id Bruno.Bruno --exact --silent",
+        "install_checklist": [
+          "CÃ i Äáº·t qua Software Center hoáº·c Winget.",
+          "LÆ°u thÆ° má»¥c collection trong repository Git ná»i bá», thÃªm tá»p chá»©a secret vÃ o .gitignore."
+        ],
+        "security_configs": [
+          "KhÃ´ng commit máº­t kháº©u/token tháº­t vÃ o tá»p .bru â sá»­ dá»¥ng biáº¿n mÃ´i trÆ°á»ng Secret cá»¥c bá»."
+        ],
+        "id": "59b39d89-9246-40d9-a368-43a69c01eca1",
+        "app_id": "44cb0ae4-15b9-4981-aa1d-09d7e01151f2",
+        "created_at": "2026-12-21T01:25:13.982517"
+      }
+    ],
+    "policy_mappings": [
+      {
+        "id": "9e6ce9b9-84a0-4abb-840e-693ed2e36184",
+        "policy_id": "7f20ea8d-72d4-49a2-9654-f6b4c612286b",
+        "policy_code": "IT-SEC-04",
+        "policy_title": "Ná»i quy Báº£o máº­t CÃ´ng cá»¥ PhÃ¡t triá»n, API Client & Äá»ng bá» Cloud",
+        "section_ref": "Äiá»u 1.1",
+        "requirement_summary": "LÃ  cÃ´ng cá»¥ kiá»m thá»­ API Æ°u tiÃªn (Approved) thay tháº¿ Postman nhá» cÆ¡ cháº¿ offline-first.",
+        "is_mandatory": true
+      }
+    ]
+  },
+  {
+    "id": "70c3a4fb-c941-4879-843a-4e74881280e8",
+    "name": "CMake",
+    "slug": "cmake",
+    "vendor": "Kitware Inc.",
+    "category": "Computer Vision - Build & C++",
+    "status": "approved",
+    "risk_level": "low",
+    "license_type": "Open Source (BSD-3-Clause)",
+    "description": "Há» thá»ng sinh cáº¥u hÃ¬nh biÃªn dá»ch C/C++ thiáº¿t yáº¿u Äá» build OpenCV kÃ¨m CUDA, Open3D, PCL, ONNX Runtime vÃ  TensorRT plugin hiá»u nÄng cao.",
+    "usage_notes": "CÃ i Äáº·t cÃ¹ng Visual Studio Build Tools trÃªn Windows hoáº·c GCC/Ninja trÃªn Linux.",
+    "allowed_departments": [
+      "AI / Computer Vision",
+      "Engineering",
+      "R&D"
+    ],
+    "tags": [
+      "computer vision",
+      "cv",
+      "cmake",
+      "c++",
+      "opencv",
+      "build",
+      "cuda",
+      "compile"
+    ],
+    "alternative_app_slugs": [],
+    "homepage_url": "https://cmake.org",
+    "created_at": "2026-12-21T01:49:57.505212",
+    "updated_at": "2026-12-21T01:49:57.505213",
+    "versions": [
+      {
+        "version_constraint": ">= 3.29.0",
+        "os_platform": "windows",
+        "sha256_hash": "4d5e6f708192a3b4c5d6e7f8091a2b3c4d5e6f708192a3b4c5d6e73290",
+        "publisher_signature": "CN=Kitware, Inc.",
+        "deploy_method": "winget",
+        "install_command": "winget install --id Kitware.CMake --exact --silent",
+        "install_checklist": [
+          "CÃ i Äáº·t qua Winget vÃ  thÃªm CMake vÃ o PATH há» thá»ng.",
+          "Kiá»m tra báº±ng lá»nh `cmake --version`."
+        ],
+        "security_configs": [
+          "Chá» táº£i nguá»n OpenCV/thÆ° viá»n phá»¥ thuá»c tá»« repository chÃ­nh thá»©c ÄÃ£ kiá»m tra hash."
+        ],
+        "id": "3ff1c46a-b853-4474-948e-0e42b1749527",
+        "app_id": "70c3a4fb-c941-4879-843a-4e74881280e8",
+        "created_at": "2026-12-21T01:49:57.505896"
+      }
+    ],
+    "policy_mappings": [
+      {
+        "id": "01285fa9-58e5-4125-ba76-ecd0006d134b",
+        "policy_id": "cb1cfbbf-2763-4e35-83bd-28df018f94f2",
+        "policy_code": "IT-CV-05",
+        "policy_title": "Ná»i quy Triá»n khai CÃ´ng cá»¥ Computer Vision, GPU/CUDA & Báº£o máº­t Dá»¯ liá»u HÃ¬nh áº£nh",
+        "section_ref": "Äiá»u 2.2",
+        "requirement_summary": "CÃ´ng cá»¥ biÃªn dá»ch chuáº©n khi build OpenCV CUDA vÃ  thÆ° viá»n C++ Computer Vision.",
+        "is_mandatory": true
+      }
+    ]
+  },
+  {
+    "id": "6b5eeb13-7e17-4cfa-89a8-6f84419ad6e7",
+    "name": "CVAT (Self-Hosted)",
+    "slug": "cvat-self-hosted",
+    "vendor": "CVAT.ai (Open Source)",
+    "category": "Computer Vision - Annotation & Labeling",
+    "status": "approved",
+    "risk_level": "low",
+    "license_type": "Open Source (MIT)",
+    "description": "Ná»n táº£ng gÃ¡n nhÃ£n áº£nh & video chuáº©n doanh nghiá»p (Bounding Box, Polygon, Polyline, Keypoints, 3D Cuboid, Tracking) cháº¡y hoÃ n toÃ n trÃªn háº¡ táº§ng ná»i bá».",
+    "usage_notes": "Triá»n khai qua Docker ná»i bá» trong máº¡ng VLAN R&D. KhÃ´ng sá»­ dá»¥ng báº£n app.cvat.ai cÃ´ng cá»ng cho dá»¯ liá»u áº£nh bÃ­ máº­t cá»§a cÃ´ng ty.",
+    "allowed_departments": [
+      "AI / Computer Vision",
+      "R&D",
+      "Data",
+      "QA"
+    ],
+    "tags": [
+      "computer vision",
+      "cv",
+      "cvat",
+      "labeling",
+      "annotation",
+      "gan nhan",
+      "yolo",
+      "coco",
+      "segmentation",
+      "video"
+    ],
+    "alternative_app_slugs": [
+      "label-studio",
+      "x-anylabeling"
+    ],
+    "homepage_url": "https://www.cvat.ai",
+    "created_at": "2026-12-21T01:49:57.506237",
+    "updated_at": "2026-12-21T01:49:57.506238",
+    "versions": [
+      {
+        "version_constraint": ">= 2.18.0",
+        "os_platform": "linux",
+        "sha256_hash": "6f708192a3b4c5d6e7f8091a2b3c4d5e6f708192a3b4c5d6e72180",
+        "publisher_signature": "Official CVAT Docker Image (Internal Mirror)",
+        "deploy_method": "manual",
+        "install_command": "docker compose -f docker-compose.yml up -d",
+        "install_checklist": [
+          "Triá»n khai trÃªn mÃ¡y chá»§ ná»i bá» ÄÃ£ cáº¥u hÃ¬nh HTTPS vÃ  xÃ¡c thá»±c SSO/LDAP.",
+          "Gáº¯n á» lÆ°u trá»¯ NAS/MinIO ná»i bá» Äá» khÃ´ng lá» dá»¯ liá»u áº£nh ra Internet.",
+          "TÃ­ch há»£p Nuclio tá»± Äá»ng gÃ¡n nhÃ£n (SAM / YOLO) chá» dÃ¹ng trá»ng sá» lÆ°u ná»i bá»."
+        ],
+        "security_configs": [
+          "Táº¯t ÄÄng kÃ½ tÃ i khoáº£n tá»± do (CVAT_ALLOW_SIGNUP=false).",
+          "Báº­t sao lÆ°u Äá»nh ká»³ PostgreSQL vÃ  tá»p nhÃ£n theo lá»ch backup ná»i bá»."
+        ],
+        "id": "e4701858-9503-46b9-87dd-1f71e3f4cde6",
+        "app_id": "6b5eeb13-7e17-4cfa-89a8-6f84419ad6e7",
+        "created_at": "2026-12-21T01:49:57.506972"
+      }
+    ],
+    "policy_mappings": [
+      {
+        "id": "bb234aaf-9c26-4f3c-8714-0be152b74c21",
+        "policy_id": "cb1cfbbf-2763-4e35-83bd-28df018f94f2",
+        "policy_code": "IT-CV-05",
+        "policy_title": "Ná»i quy Triá»n khai CÃ´ng cá»¥ Computer Vision, GPU/CUDA & Báº£o máº­t Dá»¯ liá»u HÃ¬nh áº£nh",
+        "section_ref": "Äiá»u 1.1",
+        "requirement_summary": "Ná»n táº£ng gÃ¡n nhÃ£n ná»i bá» chuáº©n hÃ³a, tuyá»t Äá»i khÃ´ng Äáº©y dá»¯ liá»u lÃªn dá»ch vá»¥ cloud cÃ´ng cá»ng.",
+        "is_mandatory": true
+      }
+    ]
+  },
+  {
+    "id": "2f7dcfdc-38c7-4a0f-97bb-e50e242a5437",
+    "name": "CloudCompare",
+    "slug": "cloudcompare",
+    "vendor": "CloudCompare Open Source",
+    "category": "Computer Vision - 3D & Point Cloud",
+    "status": "approved",
+    "risk_level": "low",
+    "license_type": "Open Source (GPL-2.0)",
+    "description": "Pháº§n má»m xá»­ lÃ½, cÄn chá»nh (ICP registration) vÃ  trá»±c quan hÃ³a ÄÃ¡m mÃ¢y Äiá»m 3D (LiDAR, RGB-D, .ply, .pcd, .las) cho bÃ i toÃ¡n 3D Computer Vision & Robotics.",
+    "usage_notes": "Hoáº¡t Äá»ng hoÃ n toÃ n offline trÃªn mÃ¡y tráº¡m ká»¹ thuáº­t.",
+    "allowed_departments": [
+      "AI / Computer Vision",
+      "R&D",
+      "Engineering"
+    ],
+    "tags": [
+      "computer vision",
+      "cv",
+      "3d",
+      "point cloud",
+      "lidar",
+      "ply",
+      "pcd",
+      "las",
+      "cloudcompare",
+      "robotics"
+    ],
+    "alternative_app_slugs": [
+      "meshlab"
+    ],
+    "homepage_url": "https://www.cloudcompare.org",
+    "created_at": "2026-12-21T01:49:57.510323",
+    "updated_at": "2026-12-21T01:49:57.510324",
+    "versions": [
+      {
+        "version_constraint": ">= 2.13.2",
+        "os_platform": "windows",
+        "sha256_hash": "d6e7f8091a2b3c4d5e6f708192a3b4c5d6e72132",
+        "publisher_signature": "CloudCompare Official Release",
+        "deploy_method": "self_service",
+        "install_command": "winget install --id CloudCompare.CloudCompare --exact --silent",
+        "install_checklist": [
+          "CÃ i Äáº·t qua Software Center / Winget.",
+          "Kiá»m tra há» trá»£ OpenGL cá»§a driver GPU khi má» ÄÃ¡m mÃ¢y Äiá»m lá»n."
+        ],
+        "security_configs": [
+          "LÆ°u dá»¯ liá»u quÃ©t 3D ná»i bá» trÃªn á» ÄÄ©a ÄÃ£ mÃ£ hÃ³a BitLocker."
+        ],
+        "id": "16468c34-bd41-477e-ade2-3b1f0f84f9e0",
+        "app_id": "2f7dcfdc-38c7-4a0f-97bb-e50e242a5437",
+        "created_at": "2026-12-21T01:49:57.510977"
+      }
+    ],
+    "policy_mappings": [
+      {
+        "id": "caa27748-9cf7-47bf-9f16-23d0e0691ef5",
+        "policy_id": "cb1cfbbf-2763-4e35-83bd-28df018f94f2",
+        "policy_code": "IT-CV-05",
+        "policy_title": "Ná»i quy Triá»n khai CÃ´ng cá»¥ Computer Vision, GPU/CUDA & Báº£o máº­t Dá»¯ liá»u HÃ¬nh áº£nh",
+        "section_ref": "Äiá»u 3.1",
+        "requirement_summary": "CÃ´ng cá»¥ phÃ¢n tÃ­ch 3D Point Cloud chuáº©n hÃ³a mÃ£ nguá»n má».",
+        "is_mandatory": true
+      }
+    ]
+  },
+  {
+    "id": "cf3e6a15-5cdb-422f-8bc5-e3405cd0ce1c",
+    "name": "DBeaver Community",
+    "slug": "dbeaver-community",
+    "vendor": "DBeaver Corp",
+    "category": "Database Management",
+    "status": "restricted",
+    "risk_level": "medium",
+    "license_type": "Open Source (Apache 2.0)",
+    "description": "CÃ´ng cá»¥ quáº£n trá» cÆ¡ sá» dá»¯ liá»u Äa há» (PostgreSQL, MySQL, Oracle, SQL Server) dÃ nh riÃªng cho ká»¹ sÆ° pháº§n má»m vÃ  dá»¯ liá»u.",
+    "usage_notes": "Chá» cáº¥p cho Engineering & Data. Báº¯t buá»c káº¿t ná»i CSDL qua SSH Bastion/VPN ná»i bá», báº­t cháº¿ Äá» Read-Only cho mÃ´i trÆ°á»ng Production.",
+    "allowed_departments": [
+      "Engineering",
+      "Data",
+      "DevOps"
+    ],
+    "tags": [
+      "database",
+      "sql",
+      "csdl",
+      "postgres",
+      "mysql",
+      "dbeaver",
+      "data"
+    ],
+    "alternative_app_slugs": [],
+    "homepage_url": "https://dbeaver.io",
+    "created_at": "2026-12-21T01:25:13.983392",
+    "updated_at": "2026-12-21T01:25:13.983393",
+    "versions": [
+      {
+        "version_constraint": ">= 24.2.0",
+        "os_platform": "windows",
+        "sha256_hash": "55667788990011223344aabbccddeeff55667788990011223344aabbccddeeff",
+        "publisher_signature": "CN=DBeaver Corporation",
+        "deploy_method": "intune",
+        "install_command": "winget install --id dbeaver.dbeaver --exact --silent",
+        "install_checklist": [
+          "Cáº§n phÃª duyá»t cá»§a TrÆ°á»ng phÃ²ng Engineering/Data.",
+          "CÃ i Äáº·t qua Intune/Software Center kÃ¨m JDBC Driver tá»« nguá»n ná»i bá».",
+          "Cáº¥u hÃ¬nh SSH Tunnel káº¿t ná»i qua Bastion Host."
+        ],
+        "security_configs": [
+          "Báº­t Connection Type = Production (Read-Only, yÃªu cáº§u xÃ¡c nháº­n trÆ°á»c khi thá»±c thi truy váº¥n ghi).",
+          "KhÃ´ng lÆ°u máº­t kháº©u CSDL trong cáº¥u hÃ¬nh cá»¥c bá» (táº¯t Save password locally)."
+        ],
+        "id": "5396bfdf-1488-407e-a99f-4ed1a138ce82",
+        "app_id": "cf3e6a15-5cdb-422f-8bc5-e3405cd0ce1c",
+        "created_at": "2026-12-21T01:25:13.984049"
+      }
+    ],
+    "policy_mappings": [
+      {
+        "id": "00536c08-0c9c-4610-abfb-3655201a3d6e",
+        "policy_id": "7f20ea8d-72d4-49a2-9654-f6b4c612286b",
+        "policy_code": "IT-SEC-04",
+        "policy_title": "Ná»i quy Báº£o máº­t CÃ´ng cá»¥ PhÃ¡t triá»n, API Client & Äá»ng bá» Cloud",
+        "section_ref": "Äiá»u 2.2",
+        "requirement_summary": "Káº¿t ná»i CSDL qua Bastion/VPN, báº­t Read-Only máº·c Äá»nh cho Production vÃ  khÃ´ng lÆ°u máº­t kháº©u cá»¥c bá».",
+        "is_mandatory": true
+      }
+    ]
+  },
+  {
+    "id": "f49ce061-6ade-4132-b36a-72492d71ce86",
+    "name": "Docker Desktop",
+    "slug": "docker-desktop",
+    "vendor": "Docker Inc.",
+    "category": "Containers & DevOps",
+    "status": "conditional",
+    "risk_level": "medium",
+    "license_type": "Commercial (Docker Business)",
+    "description": "Ná»n táº£ng cháº¡y container cá»¥c bá» cho mÃ´i trÆ°á»ng phÃ¡t triá»n microservices, Kubernetes vÃ  kiá»m thá»­ tÃ­ch há»£p.",
+    "usage_notes": "Chá» cáº¥p cho phÃ²ng Engineering & DevOps sau khi ÄÆ°á»£c phÃ¢n bá» gháº¿ báº£n quyá»n Docker Business. Báº¯t buá»c dÃ¹ng WSL2 vÃ  táº¯t má» cá»ng TCP 2375 khÃ´ng mÃ£ hÃ³a.",
+    "allowed_departments": [
+      "Engineering",
+      "DevOps"
+    ],
+    "tags": [
+      "docker",
+      "container",
+      "wsl2",
+      "devops",
+      "kubernetes",
+      "k8s",
+      "microservices"
+    ],
+    "alternative_app_slugs": [],
+    "homepage_url": "https://www.docker.com/products/docker-desktop",
+    "created_at": "2026-12-21T01:25:13.980130",
+    "updated_at": "2026-12-21T01:25:13.980130",
+    "versions": [
+      {
+        "version_constraint": ">= 4.35.0",
+        "os_platform": "macos",
+        "sha256_hash": "e5846f4b376f27fff14f60829c0c6e14120d18e9c7d62f01eb4b777ffd24bc46",
+        "publisher_signature": "Developer ID Application: Docker Inc (9BNSXJN65R)",
+        "deploy_method": "jamf",
+        "install_command": "sudo /Volumes/Docker/Docker.app/Contents/MacOS/install --accept-license",
+        "install_checklist": [
+          "Cáº¥p báº£n quyá»n Docker Business trÃªn cá»ng quáº£n trá».",
+          "Triá»n khai qua Jamf kÃ¨m cáº¥u hÃ¬nh khÃ³a registry ná»i bá»."
+        ],
+        "security_configs": [
+          "Báº­t Apple Virtualization framework + VirtioFS.",
+          "Táº¯t Telemetry vÃ  kÃ­ch hoáº¡t Enhanced Container Isolation."
+        ],
+        "id": "a9c780db-7cae-455a-bd27-26ca320f678a",
+        "app_id": "f49ce061-6ade-4132-b36a-72492d71ce86",
+        "created_at": "2026-12-21T01:25:13.981510"
+      },
+      {
+        "version_constraint": ">= 4.35.0",
+        "os_platform": "windows",
+        "sha256_hash": "d4735e3a265e16eee03f59718b9b5d03019c07d8b6c51f90da3a666eec13ab35",
+        "publisher_signature": "CN=Docker Inc, O=Docker Inc, L=Palo Alto, S=California, C=US",
+        "deploy_method": "intune",
+        "install_command": "DockerDesktopInstaller.exe install --quiet --accept-license --backend=wsl-2",
+        "install_checklist": [
+          "XÃ¡c nháº­n ngÆ°á»i dÃ¹ng thuá»c phÃ²ng Engineering/DevOps vÃ  ÄÃ£ ÄÆ°á»£c cáº¥p gháº¿ Docker Business.",
+          "IT Ops báº­t sáºµn tÃ­nh nÄng Windows Subsystem for Linux 2 (WSL2) vÃ  Virtual Machine Platform.",
+          "Triá»n khai gÃ³i cÃ i Äáº·t qua Intune kÃ¨m tá»p cáº¥u hÃ¬nh admin-settings.json ÄÃ£ khÃ³a chÃ­nh sÃ¡ch.",
+          "ThÃªm tÃ i khoáº£n ngÆ°á»i dÃ¹ng vÃ o nhÃ³m docker-users (khÃ´ng cáº¥p Local Admin toÃ n quyá»n)."
+        ],
+        "security_configs": [
+          "KHÃNG báº­t 'Expose daemon on tcp://localhost:2375 without TLS'.",
+          "Táº¯t Send usage statistics (Telemetry = false).",
+          "Cáº¥u hÃ¬nh Registry Mirror trá» vá» Private Registry ná»i bá» cá»§a cÃ´ng ty.",
+          "Báº­t Enhanced Container Isolation (ECI) trong Docker Business."
+        ],
+        "id": "0a603da6-593a-4ef0-8770-1814a1a54c23",
+        "app_id": "f49ce061-6ade-4132-b36a-72492d71ce86",
+        "created_at": "2026-12-21T01:25:13.981507"
+      }
+    ],
+    "policy_mappings": [
+      {
+        "id": "beb1877a-0cd1-4172-8e56-8d3e9887665d",
+        "policy_id": "7f20ea8d-72d4-49a2-9654-f6b4c612286b",
+        "policy_code": "IT-SEC-04",
+        "policy_title": "Ná»i quy Báº£o máº­t CÃ´ng cá»¥ PhÃ¡t triá»n, API Client & Äá»ng bá» Cloud",
+        "section_ref": "Äiá»u 2.1",
+        "requirement_summary": "Báº¯t buá»c dÃ¹ng WSL2, táº¯t cá»ng TCP 2375 khÃ´ng TLS, táº¯t telemetry vÃ  chá» pull image tá»« nguá»n duyá»t.",
+        "is_mandatory": true
+      },
+      {
+        "id": "01935c66-6767-4ed5-b18c-429a784dffaf",
+        "policy_id": "deb696a4-965f-4c02-a1d6-6e9f34d7530d",
+        "policy_code": "IT-LIC-03",
+        "policy_title": "Quy Äá»nh Báº£n quyá»n Pháº§n má»m, MÃ£ nguá»n má» & Quáº£n lÃ½ Máº­t kháº©u",
+        "section_ref": "Äiá»u 1.1",
+        "requirement_summary": "YÃªu cáº§u phÃ¢n bá» báº£n quyá»n Docker Business trÆ°á»c khi kÃ­ch hoáº¡t trÃªn mÃ¡y doanh nghiá»p.",
+        "is_mandatory": true
+      },
+      {
+        "id": "808b2bcb-d859-4e01-873f-326663a426f4",
+        "policy_id": "3beccba2-a498-4be6-9702-60040fe3473b",
+        "policy_code": "IT-OPS-02",
+        "policy_title": "Quy chuáº©n Triá»n khai, CÃ i Äáº·t & Kiá»m tra TÃ­nh toÃ n váº¹n GÃ³i pháº§n má»m (Deployment SOP)",
+        "section_ref": "Äiá»u 1.2",
+        "requirement_summary": "Triá»n khai qua Intune/IT Ops, khÃ´ng cáº¥p quyá»n Local Admin lÃ¢u dÃ i cho láº­p trÃ¬nh viÃªn.",
+        "is_mandatory": true
+      }
+    ]
+  },
+  {
+    "id": "95361575-f0ec-4572-9ac0-474734da1c35",
+    "name": "FFmpeg",
+    "slug": "ffmpeg",
+    "vendor": "FFmpeg Project",
+    "category": "Computer Vision - Media & Frame Processing",
+    "status": "approved",
+    "risk_level": "low",
+    "license_type": "Open Source (LGPL / GPL)",
+    "description": "Bá» cÃ´ng cá»¥ dÃ²ng lá»nh xá»­ lÃ½ video, luá»ng camera RTSP, trÃ­ch xuáº¥t khung hÃ¬nh (frame extraction) vÃ  chuyá»n Äá»i codec (H.264/H.265/NVENC) cho pipeline CV.",
+    "usage_notes": "Kiá»m tra giáº¥y phÃ©p LGPL vs GPL náº¿u ÄÃ³ng gÃ³i nhá» phÃ¢n FFmpeg kÃ¨m sáº£n pháº©m thÆ°Æ¡ng máº¡i phÃ¢n phá»i ra ngoÃ i.",
+    "allowed_departments": [
+      "All"
+    ],
+    "tags": [
+      "computer vision",
+      "cv",
+      "ffmpeg",
+      "video",
+      "rtsp",
+      "frame",
+      "codec",
+      "h264",
+      "nvenc",
+      "media"
+    ],
+    "alternative_app_slugs": [],
+    "homepage_url": "https://ffmpeg.org",
+    "created_at": "2026-12-21T01:49:57.509217",
+    "updated_at": "2026-12-21T01:49:57.509218",
+    "versions": [
+      {
+        "version_constraint": ">= 7.1",
+        "os_platform": "windows",
+        "sha256_hash": "b4c5d6e7f8091a2b3c4d5e6f708192a3b4c5d6e77100",
+        "publisher_signature": "Gyan.dev / BtbN Verified Release",
+        "deploy_method": "winget",
+        "install_command": "winget install --id Gyan.FFmpeg --exact --silent",
+        "install_checklist": [
+          "CÃ i Äáº·t qua Winget vÃ  xÃ¡c nháº­n `ffmpeg -version` hoáº¡t Äá»ng.",
+          "Cáº­p nháº­t Äá»nh ká»³ Äá» vÃ¡ lá» há»ng báº£o máº­t giáº£i mÃ£ codec."
+        ],
+        "security_configs": [
+          "KhÃ´ng truyá»n thÃ´ng tin ÄÄng nháº­p RTSP (`rtsp://user:pass@...`) dÆ°á»i dáº¡ng hardcode trong script commit lÃªn Git."
+        ],
+        "id": "3b19410f-8c27-42f7-b3e0-6dd9a0cd7021",
+        "app_id": "95361575-f0ec-4572-9ac0-474734da1c35",
+        "created_at": "2026-12-21T01:49:57.509977"
+      }
+    ],
+    "policy_mappings": [
+      {
+        "id": "058b269e-06fd-4533-a0fc-f801571c66d1",
+        "policy_id": "cb1cfbbf-2763-4e35-83bd-28df018f94f2",
+        "policy_code": "IT-CV-05",
+        "policy_title": "Ná»i quy Triá»n khai CÃ´ng cá»¥ Computer Vision, GPU/CUDA & Báº£o máº­t Dá»¯ liá»u HÃ¬nh áº£nh",
+        "section_ref": "Äiá»u 3.1",
+        "requirement_summary": "CÃ´ng cá»¥ xá»­ lÃ½ video & luá»ng camera chuáº©n hÃ³a cho nhÃ³m Computer Vision.",
+        "is_mandatory": true
+      }
+    ]
+  },
+  {
+    "id": "145aeeb9-af40-4729-92e0-8504b535096a",
+    "name": "FiftyOne",
+    "slug": "fiftyone",
+    "vendor": "Voxel51 Inc.",
+    "category": "Computer Vision - Dataset & Evaluation",
+    "status": "approved",
+    "risk_level": "low",
+    "license_type": "Open Source (Apache 2.0)",
+    "description": "CÃ´ng cá»¥ trá»±c quan hÃ³a, lá»c lá»i gÃ¡n nhÃ£n, ÄÃ¡nh giÃ¡ mAP/IoU vÃ  phÃ¢n tÃ­ch phÃ¢n bá» embedding cho táº­p dá»¯ liá»u áº£nh vÃ  video quy mÃ´ lá»n.",
+    "usage_notes": "Cháº¡y hoÃ n toÃ n cá»¥c bá» trÃªn trÃ¬nh duyá»t (localhost:5151). Táº¯t gá»­i thá»ng kÃª sá»­ dá»¥ng theo chuáº©n báº£o máº­t.",
+    "allowed_departments": [
+      "AI / Computer Vision",
+      "R&D",
+      "Data"
+    ],
+    "tags": [
+      "computer vision",
+      "cv",
+      "fiftyone",
+      "dataset",
+      "evaluation",
+      "map",
+      "iou",
+      "visualization",
+      "voxel51"
+    ],
+    "alternative_app_slugs": [],
+    "homepage_url": "https://docs.voxel51.com",
+    "created_at": "2026-12-21T01:49:57.507799",
+    "updated_at": "2026-12-21T01:49:57.507800",
+    "versions": [
+      {
+        "version_constraint": ">= 1.0.0",
+        "os_platform": "windows",
+        "sha256_hash": "92a3b4c5d6e7f8091a2b3c4d5e6f708192a3b4c5d6e71000",
+        "publisher_signature": "PyPI Voxel51 Official Package",
+        "deploy_method": "self_service",
+        "install_command": "pip install fiftyone",
+        "install_checklist": [
+          "CÃ i Äáº·t trong mÃ´i trÆ°á»ng Miniforge cá»§a dá»± Ã¡n.",
+          "Chá» bind giao diá»n web trÃªn `127.0.0.1` khi phÃ¢n tÃ­ch dá»¯ liá»u cá»¥c bá»."
+        ],
+        "security_configs": [
+          "Äáº·t `FIFTYONE_DO_NOT_TRACK=true` trong biáº¿n mÃ´i trÆ°á»ng há» thá»ng."
+        ],
+        "id": "722e461b-86b6-4a1e-80c2-d3c095585add",
+        "app_id": "145aeeb9-af40-4729-92e0-8504b535096a",
+        "created_at": "2026-12-21T01:49:57.508712"
+      }
+    ],
+    "policy_mappings": [
+      {
+        "id": "0f318d18-f4c6-4cb8-abd4-4bc4005f9a5d",
+        "policy_id": "cb1cfbbf-2763-4e35-83bd-28df018f94f2",
+        "policy_code": "IT-CV-05",
+        "policy_title": "Ná»i quy Triá»n khai CÃ´ng cá»¥ Computer Vision, GPU/CUDA & Báº£o máº­t Dá»¯ liá»u HÃ¬nh áº£nh",
+        "section_ref": "Äiá»u 3.1",
+        "requirement_summary": "CÃ´ng cá»¥ kiá»m thá»­ cháº¥t lÆ°á»£ng táº­p dá»¯ liá»u CV chuáº©n hÃ³a mÃ£ nguá»n má».",
+        "is_mandatory": true
+      }
+    ]
+  },
+  {
+    "id": "16016d26-63a4-4f39-a0c8-f2347f3b8539",
+    "name": "GIMP",
+    "slug": "gimp",
+    "vendor": "GIMP Development Team",
+    "category": "Computer Vision - Image Inspection",
+    "status": "approved",
+    "risk_level": "low",
+    "license_type": "Open Source (GPL-3.0)",
+    "description": "Pháº§n má»m biÃªn táº­p vÃ  kiá»m tra áº£nh raster mÃ£ nguá»n má» há» trá»£ kiá»m tra tá»«ng kÃªnh mÃ u (RGB/Alpha), táº¡o vÃ  chá»nh sá»­a mask phÃ¢n vÃ¹ng áº£nh (segmentation mask).",
+    "usage_notes": "Pháº§n má»m chá»nh sá»­a áº£nh & mask miá»n phÃ­ thay tháº¿ Photoshop cho Äá»i ngÅ© ká»¹ sÆ° CV.",
+    "allowed_departments": [
+      "All"
+    ],
+    "tags": [
+      "computer vision",
+      "cv",
+      "gimp",
+      "image",
+      "mask",
+      "segmentation",
+      "raster",
+      "xu ly anh"
+    ],
+    "alternative_app_slugs": [],
+    "homepage_url": "https://www.gimp.org",
+    "created_at": "2026-12-21T01:49:57.511304",
+    "updated_at": "2026-12-21T01:49:57.511305",
+    "versions": [
+      {
+        "version_constraint": ">= 2.10.38",
+        "os_platform": "windows",
+        "sha256_hash": "f8091a2b3c4d5e6f708192a3b4c5d6e721038",
+        "publisher_signature": "GIMP Official Signed Installer",
+        "deploy_method": "winget",
+        "install_command": "winget install --id GIMP.GIMP --exact --silent",
+        "install_checklist": [
+          "CÃ i Äáº·t qua Winget / Software Center."
+        ],
+        "security_configs": [
+          "KhÃ´ng cÃ i plugin bÃªn thá»© ba chÆ°a ÄÆ°á»£c tháº©m Äá»nh."
+        ],
+        "id": "4e507cfa-b6db-47f3-994a-11e301616970",
+        "app_id": "16016d26-63a4-4f39-a0c8-f2347f3b8539",
+        "created_at": "2026-12-21T01:49:57.511932"
+      }
+    ],
+    "policy_mappings": [
+      {
+        "id": "ec0435c1-5946-49d5-81c5-9e608f812bc5",
+        "policy_id": "3beccba2-a498-4be6-9702-60040fe3473b",
+        "policy_code": "IT-OPS-02",
+        "policy_title": "Quy chuáº©n Triá»n khai, CÃ i Äáº·t & Kiá»m tra TÃ­nh toÃ n váº¹n GÃ³i pháº§n má»m (Deployment SOP)",
+        "section_ref": "Äiá»u 1.1",
+        "requirement_summary": "XÃ¡c thá»±c chá»¯ kÃ½ sá» vÃ  táº£i tá»« nguá»n chÃ­nh thá»©c.",
+        "is_mandatory": true
+      }
+    ]
+  },
+  {
+    "id": "5f5fb272-2fc5-4405-8a18-a5c7b2c919e9",
+    "name": "Intel OpenVINO Toolkit",
+    "slug": "intel-openvino-toolkit",
+    "vendor": "Intel Corporation",
+    "category": "Computer Vision - Inference & Edge",
+    "status": "approved",
+    "risk_level": "low",
+    "license_type": "Open Source (Apache 2.0)",
+    "description": "Bá» cÃ´ng cá»¥ tá»i Æ°u hÃ³a vÃ  suy luáº­n Computer Vision tá»c Äá» cao trÃªn Intel CPU, iGPU vÃ  NPU, lÃ½ tÆ°á»ng cho thiáº¿t bá» Edge/IPC khÃ´ng cÃ³ GPU rá»i.",
+    "usage_notes": "Khuyáº¿n khÃ­ch dÃ¹ng cho bÃ i toÃ¡n triá»n khai Edge/IPC nhÃ  mÃ¡y vÃ  laptop Windows khÃ´ng cÃ³ card NVIDIA.",
+    "allowed_departments": [
+      "All"
+    ],
+    "tags": [
+      "computer vision",
+      "cv",
+      "openvino",
+      "intel",
+      "inference",
+      "edge",
+      "cpu",
+      "npu",
+      "onnx",
+      "yolo"
+    ],
+    "alternative_app_slugs": [
+      "onnx-runtime"
+    ],
+    "homepage_url": "https://docs.openvino.ai",
+    "created_at": "2026-12-21T01:49:57.501702",
+    "updated_at": "2026-12-21T01:49:57.501704",
+    "versions": [
+      {
+        "version_constraint": ">= 2024.5",
+        "os_platform": "windows",
+        "sha256_hash": "8e503c612f1ba456789abcdef0123456789abcdef0123456789abcde2450",
+        "publisher_signature": "CN=Intel Corporation",
+        "deploy_method": "self_service",
+        "install_command": "pip install openvino openvino-dev",
+        "install_checklist": [
+          "CÃ i Äáº·t trong mÃ´i trÆ°á»ng Miniforge riÃªng cá»§a dá»± Ã¡n.",
+          "Kiá»m tra thiáº¿t bá» suy luáº­n kháº£ dá»¥ng (CPU, GPU, NPU) báº±ng openvino.Core().available_devices."
+        ],
+        "security_configs": [
+          "Táº¯t OpenVINO telemetry náº¿u báº­t máº·c Äá»nh khi sá»­ dá»¥ng CLI cÃ´ng cá»¥ chuyá»n Äá»i."
+        ],
+        "id": "b58fb636-f131-410c-b52c-fa48b88599f8",
+        "app_id": "5f5fb272-2fc5-4405-8a18-a5c7b2c919e9",
+        "created_at": "2026-12-21T01:49:57.502799"
+      }
+    ],
+    "policy_mappings": [
+      {
+        "id": "4f60df51-8bc4-4375-812e-05bd98d21333",
+        "policy_id": "cb1cfbbf-2763-4e35-83bd-28df018f94f2",
+        "policy_code": "IT-CV-05",
+        "policy_title": "Ná»i quy Triá»n khai CÃ´ng cá»¥ Computer Vision, GPU/CUDA & Báº£o máº­t Dá»¯ liá»u HÃ¬nh áº£nh",
+        "section_ref": "Äiá»u 3.1",
+        "requirement_summary": "CÃ´ng cá»¥ tá»i Æ°u hÃ³a suy luáº­n Edge chuáº©n hÃ³a mÃ£ nguá»n má» (Apache 2.0).",
+        "is_mandatory": true
+      }
+    ]
+  },
+  {
+    "id": "281e4dca-f215-4eef-9577-82b92477678e",
+    "name": "Intel RealSense SDK 2.0",
+    "slug": "intel-realsense-sdk",
+    "vendor": "Intel Corporation",
+    "category": "Computer Vision - Camera & Sensor SDK",
+    "status": "conditional",
+    "risk_level": "medium",
+    "license_type": "Open Source (Apache 2.0)",
+    "description": "Bá» SDK, driver thiáº¿t bá» vÃ  RealSense Viewer cho camera chiá»u sÃ¢u RGB-D (D435/D455/L515) phá»¥c vá»¥ Äo Äáº¡c 3D, SLAM vÃ  Robotics.",
+    "usage_notes": "CÃ³ Äiá»u kiá»n: cáº§n IT Ops cÃ i Äáº·t driver USB/UDEV vÃ  chá» káº¿t ná»i thiáº¿t bá» camera tÃ i sáº£n cÃ´ng ty.",
+    "allowed_departments": [
+      "AI / Computer Vision",
+      "R&D"
+    ],
+    "tags": [
+      "computer vision",
+      "cv",
+      "camera",
+      "rgbd",
+      "depth",
+      "realsense",
+      "intel",
+      "3d",
+      "slam",
+      "sdk"
+    ],
+    "alternative_app_slugs": [],
+    "homepage_url": "https://github.com/IntelRealSense/librealsense",
+    "created_at": "2026-12-21T01:49:57.511790",
+    "updated_at": "2026-12-21T01:49:57.511791",
+    "versions": [
+      {
+        "version_constraint": ">= 2.55.1",
+        "os_platform": "windows",
+        "sha256_hash": "091a2b3c4d5e6f708192a3b4c5d6e72551",
+        "publisher_signature": "CN=Intel Corporation",
+        "deploy_method": "intune",
+        "install_command": "winget install --id Intel.RealSenseSDK --exact --silent",
+        "install_checklist": [
+          "IT Ops cÃ i Äáº·t gÃ³i SDK vÃ  cáº­p nháº­t firmware camera trong phÃ²ng lab.",
+          "Kiá»m tra luá»ng RGB + Depth hoáº¡t Äá»ng trÃªn RealSense Viewer."
+        ],
+        "security_configs": [
+          "Chá» cáº¥p quyá»n thiáº¿t bá» USB camera ÄÃ£ ÄÄng kÃ½ mÃ£ tÃ i sáº£n (USB Whitelist)."
+        ],
+        "id": "d947d975-fca8-4f12-ac3e-2d93786519fc",
+        "app_id": "281e4dca-f215-4eef-9577-82b92477678e",
+        "created_at": "2026-12-21T01:49:57.512428"
+      }
+    ],
+    "policy_mappings": [
+      {
+        "id": "9fe5a792-f0bb-4442-93a8-2bfacfbad261",
+        "policy_id": "cb1cfbbf-2763-4e35-83bd-28df018f94f2",
+        "policy_code": "IT-CV-05",
+        "policy_title": "Ná»i quy Triá»n khai CÃ´ng cá»¥ Computer Vision, GPU/CUDA & Báº£o máº­t Dá»¯ liá»u HÃ¬nh áº£nh",
+        "section_ref": "Äiá»u 3.2",
+        "requirement_summary": "CÃ i Äáº·t SDK camera cÃ´ng nghiá»p qua IT Ops do yÃªu cáº§u driver há» thá»ng.",
+        "is_mandatory": true
+      }
+    ]
+  },
+  {
+    "id": "b888c833-fd64-447d-8cab-a27070f55794",
+    "name": "Label Studio (Self-Hosted)",
+    "slug": "label-studio",
+    "vendor": "HumanSignal (Open Source)",
+    "category": "Computer Vision - Annotation & Labeling",
+    "status": "approved",
+    "risk_level": "low",
+    "license_type": "Open Source (Apache 2.0)",
+    "description": "CÃ´ng cá»¥ gÃ¡n nhÃ£n Äa phÆ°Æ¡ng thá»©c mÃ£ nguá»n má» há» trá»£ phÃ¢n loáº¡i áº£nh, nháº­n diá»n Äá»i tÆ°á»£ng, phÃ¢n vÃ¹ng ngá»¯ nghÄ©a, OCR vÃ  káº¿t ná»i ML Backend cá»¥c bá».",
+    "usage_notes": "Cháº¡y trÃªn localhost hoáº·c mÃ¡y chá»§ ná»i bá». Táº¯t telemetry máº·c Äá»nh báº±ng biáº¿n mÃ´i trÆ°á»ng trÆ°á»c khi khá»i cháº¡y.",
+    "allowed_departments": [
+      "AI / Computer Vision",
+      "R&D",
+      "Data",
+      "QA"
+    ],
+    "tags": [
+      "computer vision",
+      "cv",
+      "label studio",
+      "labeling",
+      "annotation",
+      "gan nhan",
+      "ocr",
+      "segmentation",
+      "dataset"
+    ],
+    "alternative_app_slugs": [
+      "cvat-self-hosted",
+      "x-anylabeling"
+    ],
+    "homepage_url": "https://labelstud.io",
+    "created_at": "2026-12-21T01:49:57.506812",
+    "updated_at": "2026-12-21T01:49:57.506813",
+    "versions": [
+      {
+        "version_constraint": ">= 1.13.0",
+        "os_platform": "windows",
+        "sha256_hash": "708192a3b4c5d6e7f8091a2b3c4d5e6f708192a3b4c5d6e71130",
+        "publisher_signature": "PyPI HumanSignal Official Package",
+        "deploy_method": "self_service",
+        "install_command": "pip install label-studio",
+        "install_checklist": [
+          "CÃ i Äáº·t trong mÃ´i trÆ°á»ng Miniforge riÃªng.",
+          "Khá»i cháº¡y trÃªn cá»ng ná»i bá» vÃ  cáº¥u hÃ¬nh thÆ° má»¥c dá»¯ liá»u cá»¥c bá» ÄÃ£ mÃ£ hÃ³a."
+        ],
+        "security_configs": [
+          "Äáº·t biáº¿n mÃ´i trÆ°á»ng `LABEL_STUDIO_COLLECT_ANALYTICS=false` Äá» táº¯t telemetry.",
+          "Äáº·t `LABEL_STUDIO_DISABLE_SIGNUP_WITHOUT_LINK=true` khi cháº¡y cháº¿ Äá» nhÃ³m."
+        ],
+        "id": "7843de73-ced9-41e1-8ca8-1debe0f64145",
+        "app_id": "b888c833-fd64-447d-8cab-a27070f55794",
+        "created_at": "2026-12-21T01:49:57.507457"
+      }
+    ],
+    "policy_mappings": [
+      {
+        "id": "55693aed-bdb2-4a85-b66a-d0d22d17140f",
+        "policy_id": "cb1cfbbf-2763-4e35-83bd-28df018f94f2",
+        "policy_code": "IT-CV-05",
+        "policy_title": "Ná»i quy Triá»n khai CÃ´ng cá»¥ Computer Vision, GPU/CUDA & Báº£o máº­t Dá»¯ liá»u HÃ¬nh áº£nh",
+        "section_ref": "Äiá»u 1.1",
+        "requirement_summary": "CÃ´ng cá»¥ gÃ¡n nhÃ£n cá»¥c bá»/ná»i bá» ÄÆ°á»£c phÃª duyá»t cho dá»¯ liá»u áº£nh vÃ  OCR.",
+        "is_mandatory": true
+      }
+    ]
+  },
+  {
+    "id": "fff048f1-7e62-4f87-806b-e7b2940e85d8",
+    "name": "MLflow (Self-Hosted Tracking)",
+    "slug": "mlflow",
+    "vendor": "Linux Foundation / LF AI & Data",
+    "category": "Computer Vision - MLOps & Tracking",
+    "status": "approved",
+    "risk_level": "low",
+    "license_type": "Open Source (Apache 2.0)",
+    "description": "Ná»n táº£ng theo dÃµi thá»­ nghiá»m huáº¥n luyá»n (metrics mAP/Loss, hyperparameters), quáº£n lÃ½ phiÃªn báº£n mÃ´ hÃ¬nh vÃ  lÆ°u trá»¯ artifact trÃªn mÃ¡y chá»§ ná»i bá».",
+    "usage_notes": "Káº¿t ná»i vá» MLflow Tracking Server ná»i bá» cá»§a cÃ´ng ty, khÃ´ng Äáº©y artifact mÃ´ hÃ¬nh lÃªn dá»ch vá»¥ tracking cÃ´ng cá»ng.",
+    "allowed_departments": [
+      "AI / Computer Vision",
+      "R&D",
+      "Data",
+      "Engineering"
+    ],
+    "tags": [
+      "computer vision",
+      "cv",
+      "mlflow",
+      "mlops",
+      "tracking",
+      "model registry",
+      "experiment",
+      "training"
+    ],
+    "alternative_app_slugs": [],
+    "homepage_url": "https://mlflow.org",
+    "created_at": "2026-12-21T01:49:57.512757",
+    "updated_at": "2026-12-21T01:49:57.512758",
+    "versions": [
+      {
+        "version_constraint": ">= 2.17.0",
+        "os_platform": "windows",
+        "sha256_hash": "2b3c4d5e6f708192a3b4c5d6e72170",
+        "publisher_signature": "PyPI MLflow Official Package",
+        "deploy_method": "self_service",
+        "install_command": "pip install mlflow",
+        "install_checklist": [
+          "CÃ i Äáº·t client `mlflow` trong mÃ´i trÆ°á»ng Miniforge.",
+          "Cáº¥u hÃ¬nh biáº¿n mÃ´i trÆ°á»ng `MLFLOW_TRACKING_URI` trá» vá» server HTTPS ná»i bá»."
+        ],
+        "security_configs": [
+          "Báº­t xÃ¡c thá»±c token/SSO khi Äáº©y model artifact lÃªn Registry ná»i bá»."
+        ],
+        "id": "50329322-e778-4297-88c6-57f992e7f9f2",
+        "app_id": "fff048f1-7e62-4f87-806b-e7b2940e85d8",
+        "created_at": "2026-12-21T01:49:57.513407"
+      }
+    ],
+    "policy_mappings": [
+      {
+        "id": "73d7fa5a-d790-4f9e-af9c-f9f998807691",
+        "policy_id": "cb1cfbbf-2763-4e35-83bd-28df018f94f2",
+        "policy_code": "IT-CV-05",
+        "policy_title": "Ná»i quy Triá»n khai CÃ´ng cá»¥ Computer Vision, GPU/CUDA & Báº£o máº­t Dá»¯ liá»u HÃ¬nh áº£nh",
+        "section_ref": "Äiá»u 3.1",
+        "requirement_summary": "CÃ´ng cá»¥ theo dÃµi huáº¥n luyá»n vÃ  quáº£n lÃ½ vÃ²ng Äá»i mÃ´ hÃ¬nh chuáº©n hÃ³a ná»i bá».",
+        "is_mandatory": true
+      }
+    ]
+  },
+  {
+    "id": "44dbf664-2616-4a67-a9bb-1301d76a3fbb",
+    "name": "MeshLab",
+    "slug": "meshlab",
+    "vendor": "ISTI - CNR",
+    "category": "Computer Vision - 3D & Point Cloud",
+    "status": "approved",
+    "risk_level": "low",
+    "license_type": "Open Source (GPL-3.0)",
+    "description": "CÃ´ng cá»¥ mÃ£ nguá»n má» xá»­ lÃ½ lÆ°á»i Äa giÃ¡c 3D (3D mesh), tÃ¡i táº¡o bá» máº·t (Poisson reconstruction), lá»c nhiá»u vÃ  kiá»m tra mÃ´ hÃ¬nh photogrammetry/NeRF/3DGS.",
+    "usage_notes": "Cháº¡y hoÃ n toÃ n offline, phÃ¹ há»£p kiá»m thá»­ Äáº§u ra cÃ¡c bÃ i toÃ¡n 3D Vision.",
+    "allowed_departments": [
+      "AI / Computer Vision",
+      "R&D",
+      "Engineering"
+    ],
+    "tags": [
+      "computer vision",
+      "cv",
+      "3d",
+      "mesh",
+      "meshlab",
+      "photogrammetry",
+      "nerf",
+      "obj",
+      "stl",
+      "ply"
+    ],
+    "alternative_app_slugs": [
+      "cloudcompare"
+    ],
+    "homepage_url": "https://www.meshlab.net",
+    "created_at": "2026-12-21T01:49:57.510805",
+    "updated_at": "2026-12-21T01:49:57.510806",
+    "versions": [
+      {
+        "version_constraint": ">= 2023.12",
+        "os_platform": "windows",
+        "sha256_hash": "e7f8091a2b3c4d5e6f708192a3b4c5d6e7202312",
+        "publisher_signature": "CNR-ISTI Visual Computing Lab Official Release",
+        "deploy_method": "self_service",
+        "install_command": "winget install --id ISTI-CNR.MeshLab --exact --silent",
+        "install_checklist": [
+          "CÃ i Äáº·t qua Winget / Software Center."
+        ],
+        "security_configs": [
+          "Chá» má» tá»p 3D tá»« nguá»n dá»± Ã¡n ná»i bá» ÄÃ£ kiá»m tra."
+        ],
+        "id": "1fcfe72e-a84e-419d-b34f-5006b1e624cc",
+        "app_id": "44dbf664-2616-4a67-a9bb-1301d76a3fbb",
+        "created_at": "2026-12-21T01:49:57.511468"
+      }
+    ],
+    "policy_mappings": [
+      {
+        "id": "64099a39-7bf0-4c8b-b8b3-9f2adb03baa3",
+        "policy_id": "cb1cfbbf-2763-4e35-83bd-28df018f94f2",
+        "policy_code": "IT-CV-05",
+        "policy_title": "Ná»i quy Triá»n khai CÃ´ng cá»¥ Computer Vision, GPU/CUDA & Báº£o máº­t Dá»¯ liá»u HÃ¬nh áº£nh",
+        "section_ref": "Äiá»u 3.1",
+        "requirement_summary": "CÃ´ng cá»¥ xá»­ lÃ½ lÆ°á»i 3D chuáº©n hÃ³a mÃ£ nguá»n má».",
+        "is_mandatory": true
+      }
+    ]
+  },
+  {
+    "id": "af3bd092-23b0-4ffc-b58f-8886aacd8090",
+    "name": "Miniforge (Conda / Mamba)",
+    "slug": "miniforge",
+    "vendor": "conda-forge Community",
+    "category": "Computer Vision - Environment",
+    "status": "approved",
+    "risk_level": "low",
+    "license_type": "Open Source (BSD-3-Clause)",
+    "description": "TrÃ¬nh quáº£n lÃ½ mÃ´i trÆ°á»ng Python/C++ mÃ£ nguá»n má» (Conda + Mamba) sá»­ dá»¥ng hoÃ n toÃ n kÃªnh conda-forge, thay tháº¿ há»£p lá» cho Anaconda Distribution.",
+    "usage_notes": "Pháº§n má»m quáº£n lÃ½ mÃ´i trÆ°á»ng Python báº¯t buá»c cho cÃ¡c nhÃ³m AI/Computer Vision Äá» trÃ¡nh vi pháº¡m báº£n quyá»n thÆ°Æ¡ng máº¡i Anaconda.",
+    "allowed_departments": [
+      "All"
+    ],
+    "tags": [
+      "computer vision",
+      "cv",
+      "python",
+      "conda",
+      "mamba",
+      "miniforge",
+      "environment",
+      "thay the anaconda"
+    ],
+    "alternative_app_slugs": [],
+    "homepage_url": "https://github.com/conda-forge/miniforge",
+    "created_at": "2026-12-21T01:49:57.503197",
+    "updated_at": "2026-12-21T01:49:57.503198",
+    "versions": [
+      {
+        "version_constraint": ">= 24.9.0",
+        "os_platform": "linux",
+        "sha256_hash": "2b3c4d5e6f708192a3b4c5d6e7f8091a2b3c4d5e6f708192a3b4c5d6e72491",
+        "publisher_signature": "GitHub conda-forge SHA256 Verified",
+        "deploy_method": "manual",
+        "install_command": "bash Miniforge3-Linux-x86_64.sh -b -p $HOME/miniforge3",
+        "install_checklist": [
+          "Kiá»m tra SHA-256 cá»§a script cÃ i Äáº·t trÆ°á»c khi cháº¡y."
+        ],
+        "security_configs": [
+          "Chá» cÃ i gÃ³i tá»« conda-forge vÃ  PyPI mirror ná»i bá»."
+        ],
+        "id": "abce5380-da3d-4ced-89f2-8a4ba0c82bce",
+        "app_id": "af3bd092-23b0-4ffc-b58f-8886aacd8090",
+        "created_at": "2026-12-21T01:49:57.503918"
+      },
+      {
+        "version_constraint": ">= 24.9.0",
+        "os_platform": "windows",
+        "sha256_hash": "1a2b3c4d5e6f708192a3b4c5d6e7f8091a2b3c4d5e6f708192a3b4c5d6e72490",
+        "publisher_signature": "GitHub conda-forge Official Release",
+        "deploy_method": "winget",
+        "install_command": "winget install --id CondaForge.Miniforge3 --exact --silent",
+        "install_checklist": [
+          "Gá»¡ bá» Anaconda/Miniconda kÃªnh defaults náº¿u Äang tá»n táº¡i trÃªn mÃ¡y.",
+          "CÃ i Äáº·t Miniforge3 á» pháº¡m vi User (khÃ´ng cáº§n quyá»n Local Admin).",
+          "XÃ¡c minh cáº¥u hÃ¬nh `.condarc` chá» sá»­ dá»¥ng kÃªnh `conda-forge`."
+        ],
+        "security_configs": [
+          "KhÃ´ng thÃªm kÃªnh `defaults` (repo.anaconda.com) vÃ o tá»p cáº¥u hÃ¬nh `.condarc`."
+        ],
+        "id": "f1232621-0480-42b7-b62d-4af675dda29e",
+        "app_id": "af3bd092-23b0-4ffc-b58f-8886aacd8090",
+        "created_at": "2026-12-21T01:49:57.503916"
+      }
+    ],
+    "policy_mappings": [
+      {
+        "id": "0bb16ff2-5a1b-4ccf-b3e7-298600191e3c",
+        "policy_id": "cb1cfbbf-2763-4e35-83bd-28df018f94f2",
+        "policy_code": "IT-CV-05",
+        "policy_title": "Ná»i quy Triá»n khai CÃ´ng cá»¥ Computer Vision, GPU/CUDA & Báº£o máº­t Dá»¯ liá»u HÃ¬nh áº£nh",
+        "section_ref": "Äiá»u 1.2",
+        "requirement_summary": "Miniforge lÃ  lá»±a chá»n thay tháº¿ báº¯t buá»c cho Anaconda Distribution trÃªn toÃ n cÃ´ng ty.",
+        "is_mandatory": true
+      }
+    ]
+  },
+  {
+    "id": "c3bc8432-ae1d-4bc9-909f-4320fcc02813",
+    "name": "NVIDIA CUDA Toolkit",
+    "slug": "nvidia-cuda-toolkit",
+    "vendor": "NVIDIA Corporation",
+    "category": "Computer Vision - GPU & Runtime",
+    "status": "approved",
+    "risk_level": "low",
+    "license_type": "Free (NVIDIA CUDA EULA)",
+    "description": "Bá» cÃ´ng cá»¥ tÃ­nh toÃ¡n song song trÃªn GPU NVIDIA (nvcc, cuBLAS, cuFFT, Nsight) báº¯t buá»c Äá» huáº¥n luyá»n vÃ  suy luáº­n PyTorch, TensorFlow, OpenCV CUDA.",
+    "usage_notes": "Kiá»m tra tÆ°Æ¡ng thÃ­ch phiÃªn báº£n GPU Driver trÆ°á»c khi cÃ i Äáº·t (khuyáº¿n nghá» CUDA 12.4/12.6). Chá» táº£i tá»« trang chá»§ developer.nvidia.com.",
+    "allowed_departments": [
+      "AI / Computer Vision",
+      "Engineering",
+      "R&D",
+      "Data"
+    ],
+    "tags": [
+      "computer vision",
+      "cv",
+      "gpu",
+      "cuda",
+      "nvidia",
+      "pytorch",
+      "opencv",
+      "deep learning"
+    ],
+    "alternative_app_slugs": [],
+    "homepage_url": "https://developer.nvidia.com/cuda-toolkit",
+    "created_at": "2026-12-21T01:49:57.499189",
+    "updated_at": "2026-12-21T01:49:57.499192",
+    "versions": [
+      {
+        "version_constraint": ">= 12.4, < 13.0",
+        "os_platform": "linux",
+        "sha256_hash": "5b2d0f3e9c8e7123456789abcdef0123456789abcdef0123456789abcde1205",
+        "publisher_signature": "NVIDIA Official APT Repository GPG Key",
+        "deploy_method": "manual",
+        "install_command": "sudo apt-get install -y cuda-toolkit-12-6",
+        "install_checklist": [
+          "ThÃªm NVIDIA CUDA keyring chÃ­nh thá»©c vÃ  xÃ¡c thá»±c chá»¯ kÃ½ GPG.",
+          "Cáº¥u hÃ¬nh PATH & LD_LIBRARY_PATH trá» tá»i /usr/local/cuda."
+        ],
+        "security_configs": [
+          "KhÃ´ng cháº¡y tiáº¿n trÃ¬nh huáº¥n luyá»n báº±ng quyá»n root; dÃ¹ng Docker NVIDIA Container Toolkit."
+        ],
+        "id": "e65c8ff5-a016-4b59-a08c-646d5e8fe19e",
+        "app_id": "c3bc8432-ae1d-4bc9-909f-4320fcc02813",
+        "created_at": "2026-12-21T01:49:57.501013"
+      },
+      {
+        "version_constraint": ">= 12.4, < 13.0",
+        "os_platform": "windows",
+        "sha256_hash": "4a1c9e2f8b7d60123456789abcdef0123456789abcdef0123456789abcde1204",
+        "publisher_signature": "CN=NVIDIA Corporation, O=NVIDIA Corporation, C=US",
+        "deploy_method": "intune",
+        "install_command": "winget install --id Nvidia.CUDA --exact --silent",
+        "install_checklist": [
+          "Cáº­p nháº­t NVIDIA Game Ready / Studio / Enterprise Driver má»i nháº¥t trÆ°á»c khi cÃ i CUDA.",
+          "CÃ i Äáº·t Visual Studio Build Tools (MSVC) trÆ°á»c náº¿u cáº§n biÃªn dá»ch CUDA C++ extensions.",
+          "Kiá»m tra sau cÃ i Äáº·t báº±ng lá»nh `nvcc --version` vÃ  `nvidia-smi`."
+        ],
+        "security_configs": [
+          "Táº¯t NVIDIA Telemetry Services khÃ´ng cáº§n thiáº¿t trÃªn mÃ¡y tráº¡m huáº¥n luyá»n.",
+          "Cá» Äá»nh biáº¿n mÃ´i trÆ°á»ng CUDA_PATH theo phiÃªn báº£n chuáº©n cá»§a dá»± Ã¡n."
+        ],
+        "id": "2ac56803-abb5-4be3-8892-5154fd3bbf52",
+        "app_id": "c3bc8432-ae1d-4bc9-909f-4320fcc02813",
+        "created_at": "2026-12-21T01:49:57.501010"
+      }
+    ],
+    "policy_mappings": [
+      {
+        "id": "a6beb89c-1e5f-488f-9f3f-606937cd5b5a",
+        "policy_id": "cb1cfbbf-2763-4e35-83bd-28df018f94f2",
+        "policy_code": "IT-CV-05",
+        "policy_title": "Ná»i quy Triá»n khai CÃ´ng cá»¥ Computer Vision, GPU/CUDA & Báº£o máº­t Dá»¯ liá»u HÃ¬nh áº£nh",
+        "section_ref": "Äiá»u 2.2",
+        "requirement_summary": "Kiá»m tra ma tráº­n tÆ°Æ¡ng thÃ­ch NVIDIA Driver, CUDA Toolkit vÃ  C++ Build Tools.",
+        "is_mandatory": true
+      }
+    ]
+  },
+  {
+    "id": "fdcbd5ea-589f-4406-8fd1-7d2ae7951cc7",
+    "name": "NVIDIA TensorRT",
+    "slug": "nvidia-tensorrt",
+    "vendor": "NVIDIA Corporation",
+    "category": "Computer Vision - Inference & Edge",
+    "status": "conditional",
+    "risk_level": "medium",
+    "license_type": "Free (NVIDIA TensorRT EULA)",
+    "description": "SDK tá»i Æ°u hÃ³a vÃ  tÄng tá»c suy luáº­n Deep Learning (FP16/INT8 quantization) cho triá»n khai Computer Vision thá»i gian thá»±c trÃªn GPU NVIDIA vÃ  Jetson.",
+    "usage_notes": "Chá» triá»n khai cho mÃ´ hÃ¬nh ÄÃ£ chuyá»n sang Äá»nh dáº¡ng ONNX vÃ  qua kiá»m tra báº£o máº­t. KhÃ´ng tÃ¡i phÃ¢n phá»i nhá» phÃ¢n TensorRT ra ngoÃ i sáº£n pháº©m náº¿u chÆ°a rÃ  soÃ¡t EULA.",
+    "allowed_departments": [
+      "AI / Computer Vision",
+      "Engineering",
+      "R&D"
+    ],
+    "tags": [
+      "computer vision",
+      "cv",
+      "tensorrt",
+      "inference",
+      "edge",
+      "gpu",
+      "nvidia",
+      "onnx",
+      "fp16",
+      "int8"
+    ],
+    "alternative_app_slugs": [
+      "onnx-runtime",
+      "intel-openvino-toolkit"
+    ],
+    "homepage_url": "https://developer.nvidia.com/tensorrt",
+    "created_at": "2026-12-21T01:49:57.499852",
+    "updated_at": "2026-12-21T01:49:57.499853",
+    "versions": [
+      {
+        "version_constraint": ">= 10.4.0",
+        "os_platform": "linux",
+        "sha256_hash": "7d4f2b501e0a93456789abcdef0123456789abcdef0123456789abcde1041",
+        "publisher_signature": "NVIDIA Official APT Repository GPG Key",
+        "deploy_method": "manual",
+        "install_command": "sudo apt-get install -y tensorrt",
+        "install_checklist": [
+          "XÃ¡c minh trtexec hoáº¡t Äá»ng trÃªn GPU má»¥c tiÃªu."
+        ],
+        "security_configs": [
+          "Æ¯u tiÃªn cháº¡y suy luáº­n trong container ná»i bá» cÃ³ giá»i háº¡n quyá»n thiáº¿t bá» GPU."
+        ],
+        "id": "140c3718-448b-4853-8b82-5de1000caad6",
+        "app_id": "fdcbd5ea-589f-4406-8fd1-7d2ae7951cc7",
+        "created_at": "2026-12-21T01:49:57.501960"
+      },
+      {
+        "version_constraint": ">= 10.4.0",
+        "os_platform": "windows",
+        "sha256_hash": "6c3e1a4f0d9f823456789abcdef0123456789abcdef0123456789abcde1040",
+        "publisher_signature": "CN=NVIDIA Corporation",
+        "deploy_method": "manual",
+        "install_command": "pip install tensorrt --extra-index-url https://pypi.nvidia.com",
+        "install_checklist": [
+          "Äáº£m báº£o phiÃªn báº£n CUDA Toolkit vÃ  cuDNN khá»p chÃ­nh xÃ¡c báº£ng yÃªu cáº§u cá»§a TensorRT 10.x.",
+          "Chuyá»n Äá»i mÃ´ hÃ¬nh nguá»n sang ONNX trÆ°á»c khi build engine (.engine/.plan) báº±ng trtexec."
+        ],
+        "security_configs": [
+          "LÆ°u Ã½ tá»p .engine gáº¯n vá»i kiáº¿n trÃºc GPU cá»¥ thá» â chá» build trong mÃ´i trÆ°á»ng CI/CD hoáº·c mÃ¡y tráº¡m ÄÃ£ kiá»m duyá»t."
+        ],
+        "id": "39c036f2-2afc-48f6-97f7-d4b9fcbd35fb",
+        "app_id": "fdcbd5ea-589f-4406-8fd1-7d2ae7951cc7",
+        "created_at": "2026-12-21T01:49:57.501958"
+      }
+    ],
+    "policy_mappings": [
+      {
+        "id": "98b12bcc-8288-47a3-9858-376a710bc190",
+        "policy_id": "cb1cfbbf-2763-4e35-83bd-28df018f94f2",
+        "policy_code": "IT-CV-05",
+        "policy_title": "Ná»i quy Triá»n khai CÃ´ng cá»¥ Computer Vision, GPU/CUDA & Báº£o máº­t Dá»¯ liá»u HÃ¬nh áº£nh",
+        "section_ref": "Äiá»u 2.1",
+        "requirement_summary": "Chuyá»n mÃ´ hÃ¬nh sang ONNX vÃ  kiá»m tra báº±ng Netron trÆ°á»c khi build TensorRT engine.",
+        "is_mandatory": true
+      }
+    ]
+  },
+  {
+    "id": "88824a5f-48e9-4752-b7eb-a07c401b54d2",
+    "name": "Netron",
+    "slug": "netron",
+    "vendor": "Lutz Roeder",
+    "category": "Computer Vision - Model Inspection",
+    "status": "approved",
+    "risk_level": "low",
+    "license_type": "Open Source (MIT)",
+    "description": "á»¨ng dá»¥ng desktop trá»±c quan hÃ³a Äá» thá» kiáº¿n trÃºc máº¡ng nÆ¡-ron (ONNX, TensorRT, OpenVINO IR, TFLite, CoreML, PyTorch) hoáº¡t Äá»ng hoÃ n toÃ n offline.",
+    "usage_notes": "Æ¯u tiÃªn cÃ i báº£n Desktop Offline thay vÃ¬ má» trang web cÃ´ng cá»ng khi kiá»m tra kiáº¿n trÃºc mÃ´ hÃ¬nh Äá»c quyá»n cá»§a cÃ´ng ty.",
+    "allowed_departments": [
+      "All"
+    ],
+    "tags": [
+      "computer vision",
+      "cv",
+      "netron",
+      "onnx",
+      "model viewer",
+      "neural network",
+      "graph",
+      "architecture"
+    ],
+    "alternative_app_slugs": [],
+    "homepage_url": "https://netron.app",
+    "created_at": "2026-12-21T01:49:57.508382",
+    "updated_at": "2026-12-21T01:49:57.508383",
+    "versions": [
+      {
+        "version_constraint": ">= 7.9.0",
+        "os_platform": "windows",
+        "sha256_hash": "a3b4c5d6e7f8091a2b3c4d5e6f708192a3b4c5d6e77900",
+        "publisher_signature": "GitHub lutzroeder/netron Official Release",
+        "deploy_method": "winget",
+        "install_command": "winget install --id LutzRoeder.Netron --exact --silent",
+        "install_checklist": [
+          "CÃ i Äáº·t báº£n Desktop offline qua Winget hoáº·c Software Center.",
+          "Kiá»m tra input/output tensor vÃ  cÃ¡c lá»p operator cá»§a mÃ´ hÃ¬nh .onnx trÆ°á»c khi deploy."
+        ],
+        "security_configs": [
+          "Sá»­ dá»¥ng báº£n Desktop ná»i bá», khÃ´ng táº£i tá»p mÃ´ hÃ¬nh lÃªn cÃ´ng cá»¥ web bÃªn thá»© ba."
+        ],
+        "id": "623a002a-2567-4549-bf03-f9f4b64a49b1",
+        "app_id": "88824a5f-48e9-4752-b7eb-a07c401b54d2",
+        "created_at": "2026-12-21T01:49:57.509420"
+      }
+    ],
+    "policy_mappings": [
+      {
+        "id": "85040304-845e-45cf-a79b-197c973d67b1",
+        "policy_id": "cb1cfbbf-2763-4e35-83bd-28df018f94f2",
+        "policy_code": "IT-CV-05",
+        "policy_title": "Ná»i quy Triá»n khai CÃ´ng cá»¥ Computer Vision, GPU/CUDA & Báº£o máº­t Dá»¯ liá»u HÃ¬nh áº£nh",
+        "section_ref": "Äiá»u 2.1",
+        "requirement_summary": "Kiá»m tra cáº¥u trÃºc mÃ´ hÃ¬nh ONNX báº±ng Netron trÆ°á»c khi triá»n khai suy luáº­n.",
+        "is_mandatory": true
+      }
+    ]
+  },
+  {
+    "id": "a941cbfa-6ef4-4b17-a4e2-f1828eeca33e",
+    "name": "ONNX Runtime",
+    "slug": "onnx-runtime",
+    "vendor": "Microsoft & ONNX Community",
+    "category": "Computer Vision - Inference & Edge",
+    "status": "approved",
+    "risk_level": "low",
+    "license_type": "Open Source (MIT)",
+    "description": "Engine suy luáº­n Äa ná»n táº£ng há» trá»£ CPU, CUDA, TensorRT, DirectML vÃ  CoreML cho mÃ´ hÃ¬nh Computer Vision Äá»nh dáº¡ng ONNX an toÃ n.",
+    "usage_notes": "Äá»nh dáº¡ng triá»n khai mÃ´ hÃ¬nh chuáº©n ÄÆ°á»£c khuyáº¿n nghá» Äá» trÃ¡nh phá»¥ thuá»c Pickle khi ÄÃ³ng gÃ³i production.",
+    "allowed_departments": [
+      "All"
+    ],
+    "tags": [
+      "computer vision",
+      "cv",
+      "onnx",
+      "onnxruntime",
+      "inference",
+      "deployment",
+      "cross-platform",
+      "directml"
+    ],
+    "alternative_app_slugs": [
+      "intel-openvino-toolkit"
+    ],
+    "homepage_url": "https://onnxruntime.ai",
+    "created_at": "2026-12-21T01:49:57.502428",
+    "updated_at": "2026-12-21T01:49:57.502429",
+    "versions": [
+      {
+        "version_constraint": ">= 1.19.0",
+        "os_platform": "windows",
+        "sha256_hash": "9f614d72302cb56789abcdef0123456789abcdef0123456789abcde1190",
+        "publisher_signature": "PyPI / GitHub Microsoft Official Release",
+        "deploy_method": "self_service",
+        "install_command": "pip install onnxruntime-gpu",
+        "install_checklist": [
+          "Chá»n báº£n `onnxruntime-gpu` cho mÃ¡y cÃ³ CUDA hoáº·c `onnxruntime-directml` cho GPU Windows Äa hÃ£ng.",
+          "Kiá»m chá»©ng Äáº§u ra mÃ´ hÃ¬nh ONNX so vá»i mÃ´ hÃ¬nh gá»c trÆ°á»c khi triá»n khai."
+        ],
+        "security_configs": [
+          "Kiá»m tra mÃ£ bÄm SHA-256 cá»§a tá»p mÃ´ hÃ¬nh .onnx trÆ°á»c khi náº¡p vÃ o dá»ch vá»¥ production."
+        ],
+        "id": "8a3184df-df5d-49ba-9092-920c7e6d25fc",
+        "app_id": "a941cbfa-6ef4-4b17-a4e2-f1828eeca33e",
+        "created_at": "2026-12-21T01:49:57.503368"
+      }
+    ],
+    "policy_mappings": [
+      {
+        "id": "c6ea4e3c-0110-4bf9-a93f-11c7d4f62ca3",
+        "policy_id": "cb1cfbbf-2763-4e35-83bd-28df018f94f2",
+        "policy_code": "IT-CV-05",
+        "policy_title": "Ná»i quy Triá»n khai CÃ´ng cá»¥ Computer Vision, GPU/CUDA & Báº£o máº­t Dá»¯ liá»u HÃ¬nh áº£nh",
+        "section_ref": "Äiá»u 2.1",
+        "requirement_summary": "Æ¯u tiÃªn triá»n khai mÃ´ hÃ¬nh á» Äá»nh dáº¡ng ONNX thay vÃ¬ tá»p Pickle (.pkl/.pt).",
+        "is_mandatory": true
+      }
+    ]
+  },
+  {
+    "id": "29ceb79b-bef2-4306-b93c-40bcaa09a874",
+    "name": "Obsidian",
+    "slug": "obsidian",
+    "vendor": "Dynalist Inc.",
+    "category": "Knowledge & Note Taking",
+    "status": "conditional",
+    "risk_level": "medium",
+    "license_type": "Commercial License Required for Work",
+    "description": "á»¨ng dá»¥ng ghi chÃº Markdown lÆ°u trá»¯ cá»¥c bá» (Local-first), phÃ¹ há»£p tÃ i liá»u ká»¹ thuáº­t vÃ  quáº£n trá» tri thá»©c cÃ¡ nhÃ¢n.",
+    "usage_notes": "YÃªu cáº§u giáº¥y phÃ©p Commercial cá»§a cÃ´ng ty. Chá» lÆ°u Vault trÃªn mÃ¡y ÄÃ£ mÃ£ hÃ³a BitLocker/FileVault; cáº¥m báº­t Obsidian Sync cÃ¡ nhÃ¢n vÃ  cáº¥m cÃ i Community Plugin chÆ°a duyá»t.",
+    "allowed_departments": [
+      "All"
+    ],
+    "tags": [
+      "note",
+      "ghi chu",
+      "markdown",
+      "knowledge",
+      "wiki",
+      "obsidian",
+      "offline"
+    ],
+    "alternative_app_slugs": [],
+    "homepage_url": "https://obsidian.md",
+    "created_at": "2026-12-21T01:25:13.982867",
+    "updated_at": "2026-12-21T01:25:13.982867",
+    "versions": [
+      {
+        "version_constraint": ">= 1.7.4",
+        "os_platform": "windows",
+        "sha256_hash": "11223344556677889900aabbccddeeff11223344556677889900aabbccddeeff",
+        "publisher_signature": "CN=Dynalist Inc.",
+        "deploy_method": "self_service",
+        "install_command": "winget install --id Obsidian.Obsidian --exact --silent",
+        "install_checklist": [
+          "ÄÄng kÃ½ giáº¥y phÃ©p Commercial License vá»i bá» pháº­n IT Asset.",
+          "Khá»i táº¡o Vault trong thÆ° má»¥c ná»i bá» ÄÃ£ mÃ£ hÃ³a ÄÄ©a."
+        ],
+        "security_configs": [
+          "Giá»¯ báº­t Restricted Mode (cháº·n Community Plugins chÆ°a tháº©m Äá»nh).",
+          "KhÃ´ng sá»­ dá»¥ng dá»ch vá»¥ Obsidian Sync cÃ¡ nhÃ¢n."
+        ],
+        "id": "7856f911-6249-4eee-8105-74153fc71cb5",
+        "app_id": "29ceb79b-bef2-4306-b93c-40bcaa09a874",
+        "created_at": "2026-12-21T01:25:13.983548"
+      }
+    ],
+    "policy_mappings": [
+      {
+        "id": "cfc6e219-5e90-4ae0-bfd0-b16545b4478b",
+        "policy_id": "7f20ea8d-72d4-49a2-9654-f6b4c612286b",
+        "policy_code": "IT-SEC-04",
+        "policy_title": "Ná»i quy Báº£o máº­t CÃ´ng cá»¥ PhÃ¡t triá»n, API Client & Äá»ng bá» Cloud",
+        "section_ref": "Äiá»u 1.2",
+        "requirement_summary": "Chá» lÆ°u Vault cá»¥c bá» hoáº·c OneDrive doanh nghiá»p; cáº¥m báº­t Cloud Sync cÃ¡ nhÃ¢n vÃ  plugin chÆ°a duyá»t.",
+        "is_mandatory": true
+      }
+    ]
+  },
+  {
+    "id": "848ab89c-8981-41fd-a80e-a817c23e8d05",
+    "name": "Postman",
+    "slug": "postman",
+    "vendor": "Postman Inc.",
+    "category": "API Testing & Development",
+    "status": "conditional",
+    "risk_level": "medium",
+    "license_type": "Freemium / Enterprise",
+    "description": "CÃ´ng cá»¥ kiá»m thá»­ vÃ  tÃ i liá»u hÃ³a API phá» biáº¿n. CÃ³ cÆ¡ cháº¿ Äá»ng bá» ÄÃ¡m mÃ¢y nÃªn chá»u sá»± kiá»m soÃ¡t báº£o máº­t cháº·t cháº½.",
+    "usage_notes": "Báº¯t buá»c cháº¡y cháº¿ Äá» Lightweight API Client (khÃ´ng ÄÄng nháº­p Cloud) hoáº·c dÃ¹ng tÃ i khoáº£n Enterprise ÄÆ°á»£c cáº¥p. Khuyáº¿n nghá» chuyá»n sang Bruno.",
+    "allowed_departments": [
+      "Engineering",
+      "QA"
+    ],
+    "tags": [
+      "api",
+      "postman",
+      "rest",
+      "graphql",
+      "http client",
+      "cloud sync",
+      "testing"
+    ],
+    "alternative_app_slugs": [
+      "bruno"
+    ],
+    "homepage_url": "https://www.postman.com",
+    "created_at": "2026-12-21T01:25:13.982315",
+    "updated_at": "2026-12-21T01:25:13.982316",
+    "versions": [
+      {
+        "version_constraint": ">= 11.18.0",
+        "os_platform": "windows",
+        "sha256_hash": "99887766554433221100ffeeddccbbaa99887766554433221100ffeeddccbbaa",
+        "publisher_signature": "CN=Postman, Inc., O=Postman, Inc., C=US",
+        "deploy_method": "self_service",
+        "install_command": "winget install --id Postman.Postman --exact --silent",
+        "install_checklist": [
+          "ÄÃ¡nh giÃ¡ xem cÃ³ thá» dÃ¹ng Bruno thay tháº¿ trÆ°á»c khi cÃ i Postman.",
+          "CÃ i Äáº·t phiÃªn báº£n má»i nháº¥t tá»« Software Center.",
+          "Chá»n 'Use Lightweight API Client' ngay mÃ n hÃ¬nh khá»i Äá»ng Äáº§u tiÃªn."
+        ],
+        "security_configs": [
+          "KHÃNG ÄÄng nháº­p báº±ng tÃ i khoáº£n cÃ¡ nhÃ¢n Äá» trÃ¡nh tá»± Äá»ng Äá»ng bá» lÃªn Postman Cloud.",
+          "Cáº¥m tuyá»t Äá»i táº¡o Public Workspace hoáº·c lÆ°u token Production trong Environment."
+        ],
+        "id": "81928d05-9924-404a-b351-9afc99054c89",
+        "app_id": "848ab89c-8981-41fd-a80e-a817c23e8d05",
+        "created_at": "2026-12-21T01:25:13.983035"
+      }
+    ],
+    "policy_mappings": [
+      {
+        "id": "3d16cd97-8f8f-4c4a-b0a4-c4d1863739d2",
+        "policy_id": "7f20ea8d-72d4-49a2-9654-f6b4c612286b",
+        "policy_code": "IT-SEC-04",
+        "policy_title": "Ná»i quy Báº£o máº­t CÃ´ng cá»¥ PhÃ¡t triá»n, API Client & Äá»ng bá» Cloud",
+        "section_ref": "Äiá»u 1.1",
+        "requirement_summary": "Báº¯t buá»c dÃ¹ng cháº¿ Äá» Lightweight API Client, cáº¥m Äá»ng bá» Cloud cÃ¡ nhÃ¢n vÃ  cáº¥m lÆ°u token Production.",
+        "is_mandatory": true
+      }
+    ]
+  },
+  {
+    "id": "f7fd7f20-729b-465a-b0d4-c0712166bc46",
+    "name": "PyCharm Community Edition",
+    "slug": "pycharm-community",
+    "vendor": "JetBrains s.r.o.",
+    "category": "Computer Vision - IDE & Notebook",
+    "status": "approved",
+    "risk_level": "low",
+    "license_type": "Open Source (Apache 2.0)",
+    "description": "IDE phÃ¡t triá»n Python máº¡nh máº½ há» trá»£ gá»¡ lá»i trá»±c quan máº£ng NumPy/Tensor, tÃ­ch há»£p Git vÃ  quáº£n lÃ½ mÃ´i trÆ°á»ng Miniforge cho dá»± Ã¡n Computer Vision.",
+    "usage_notes": "Sá»­ dá»¥ng báº£n Community miá»n phÃ­ (Apache 2.0). Náº¿u cáº§n báº£n Professional pháº£i gá»­i yÃªu cáº§u cáº¥p báº£n quyá»n qua IT Asset.",
+    "allowed_departments": [
+      "AI / Computer Vision",
+      "Engineering",
+      "R&D",
+      "Data"
+    ],
+    "tags": [
+      "computer vision",
+      "cv",
+      "ide",
+      "python",
+      "pycharm",
+      "jetbrains",
+      "debug",
+      "numpy"
+    ],
+    "alternative_app_slugs": [
+      "visual-studio-code"
+    ],
+    "homepage_url": "https://www.jetbrains.com/pycharm",
+    "created_at": "2026-12-21T01:49:57.504328",
+    "updated_at": "2026-12-21T01:49:57.504330",
+    "versions": [
+      {
+        "version_constraint": ">= 2024.3",
+        "os_platform": "windows",
+        "sha256_hash": "3c4d5e6f708192a3b4c5d6e7f8091a2b3c4d5e6f708192a3b4c5d6e720243",
+        "publisher_signature": "CN=JetBrains s.r.o., O=JetBrains s.r.o., C=CZ",
+        "deploy_method": "intune",
+        "install_command": "winget install --id JetBrains.PyCharm.Community --exact --silent",
+        "install_checklist": [
+          "CÃ i Äáº·t báº£n Community Edition tá»« Software Center / Winget.",
+          "Trá» Python Interpreter vá» mÃ´i trÆ°á»ng Miniforge cá»§a dá»± Ã¡n."
+        ],
+        "security_configs": [
+          "Táº¯t Send Anonymous Usage Statistics vÃ  khÃ´ng cÃ i AI Assistant plugin ngoÃ i luá»ng."
+        ],
+        "id": "0d144502-6353-4cda-b905-af0bfb647c0a",
+        "app_id": "f7fd7f20-729b-465a-b0d4-c0712166bc46",
+        "created_at": "2026-12-21T01:49:57.505388"
+      }
+    ],
+    "policy_mappings": [
+      {
+        "id": "7d9569af-2f28-41ad-8e2b-2e6155dcb57f",
+        "policy_id": "cb1cfbbf-2763-4e35-83bd-28df018f94f2",
+        "policy_code": "IT-CV-05",
+        "policy_title": "Ná»i quy Triá»n khai CÃ´ng cá»¥ Computer Vision, GPU/CUDA & Báº£o máº­t Dá»¯ liá»u HÃ¬nh áº£nh",
+        "section_ref": "Äiá»u 3.1",
+        "requirement_summary": "IDE Python chuáº©n hÃ³a mÃ£ nguá»n má» cho nhÃ³m Computer Vision.",
+        "is_mandatory": true
+      }
+    ]
+  },
+  {
+    "id": "3964cd37-795f-420d-978e-b82ddefa9cdc",
+    "name": "Roboflow Public Cloud (Free Tier)",
+    "slug": "roboflow-public-cloud",
+    "vendor": "Roboflow Inc.",
+    "category": "Computer Vision - Annotation & Labeling",
+    "status": "blocked",
+    "risk_level": "critical",
+    "license_type": "Public Cloud / Dataset Public Exposure",
+    "description": "Ná»n táº£ng gÃ¡n nhÃ£n vÃ  quáº£n lÃ½ dataset áº£nh trÃªn ÄÃ¡m mÃ¢y cÃ´ng cá»ng. Báº£n Free/Public cÃ´ng khai bá» dá»¯ liá»u táº£i lÃªn, gÃ¢y nguy cÆ¡ rÃ² rá» nghiÃªm trá»ng dá»¯ liá»u sáº£n xuáº¥t vÃ  hÃ¬nh áº£nh Äá»c quyá»n.",
+    "usage_notes": "Bá» Cáº¤M (Blocked) Äá»i vá»i má»i dá»¯ liá»u hÃ¬nh áº£nh cÃ´ng ty. Sá»­ dá»¥ng CVAT (Self-Hosted) hoáº·c Label Studio ná»i bá» thay tháº¿.",
+    "allowed_departments": [],
+    "tags": [
+      "computer vision",
+      "cv",
+      "roboflow",
+      "labeling",
+      "annotation",
+      "cloud",
+      "blocked",
+      "data leak"
+    ],
+    "alternative_app_slugs": [
+      "cvat-self-hosted",
+      "label-studio",
+      "x-anylabeling"
+    ],
+    "homepage_url": "https://roboflow.com",
+    "created_at": "2026-12-21T01:49:57.513260",
+    "updated_at": "2026-12-21T01:49:57.513261",
+    "versions": [
+      {
+        "version_constraint": "PUBLIC CLOUD BLOCKED",
+        "os_platform": "web",
+        "sha256_hash": "",
+        "publisher_signature": "",
+        "deploy_method": "manual",
+        "install_command": "",
+        "install_checklist": [
+          "KhÃ´ng ÄÄng táº£i báº¥t ká»³ áº£nh/video ná»i bá» nÃ o lÃªn app.roboflow.com.",
+          "Chuyá»n toÃ n bá» dá»± Ã¡n gÃ¡n nhÃ£n vá» CVAT Self-Hosted hoáº·c Label Studio ná»i bá»."
+        ],
+        "security_configs": [
+          "Cáº£nh bÃ¡o DLP / cháº·n upload tá»p áº£nh lÃªn tÃªn miá»n *.roboflow.com trÃªn Proxy doanh nghiá»p."
+        ],
+        "id": "347c4a1c-ec0c-48f6-b802-ad81f5f08bec",
+        "app_id": "3964cd37-795f-420d-978e-b82ddefa9cdc",
+        "created_at": "2026-12-21T01:49:57.513836"
+      }
+    ],
+    "policy_mappings": [
+      {
+        "id": "d1184e34-7e4c-4992-8b29-e875e4b28f6a",
+        "policy_id": "cb1cfbbf-2763-4e35-83bd-28df018f94f2",
+        "policy_code": "IT-CV-05",
+        "policy_title": "Ná»i quy Triá»n khai CÃ´ng cá»¥ Computer Vision, GPU/CUDA & Báº£o máº­t Dá»¯ liá»u HÃ¬nh áº£nh",
+        "section_ref": "Äiá»u 1.1",
+        "requirement_summary": "Cáº¥m tuyá»t Äá»i táº£i dá»¯ liá»u hÃ¬nh áº£nh ná»i bá» lÃªn ná»n táº£ng gÃ¡n nhÃ£n cÃ´ng cá»ng.",
+        "is_mandatory": true
+      },
+      {
+        "id": "f54d8dc8-ff8a-49ce-9980-c4819640293c",
+        "policy_id": "75c3d084-cd8b-4333-8c97-395922c49175",
+        "policy_code": "IT-SEC-01",
+        "policy_title": "ChÃ­nh sÃ¡ch Quáº£n lÃ½ Danh má»¥c Pháº§n má»m Whitelist & Kiá»m soÃ¡t CÃ i Äáº·t",
+        "section_ref": "Äiá»u 2.2",
+        "requirement_summary": "Chuyá»n Äá»i sang pháº§n má»m thay tháº¿ ná»i bá» ÄÃ£ phÃª duyá»t (CVAT / Label Studio).",
+        "is_mandatory": true
+      }
+    ]
+  },
+  {
+    "id": "691bc4d0-a7da-4ad6-9e46-8a23a75d34bd",
+    "name": "VLC Media Player",
+    "slug": "vlc-media-player",
+    "vendor": "VideoLAN",
+    "category": "Computer Vision - Media & Frame Processing",
+    "status": "approved",
+    "risk_level": "low",
+    "license_type": "Open Source (GPL-2.0)",
+    "description": "TrÃ¬nh phÃ¡t Äa phÆ°Æ¡ng tiá»n há» trá»£ kiá»m tra nhanh luá»ng camera IP/RTSP, thÃ´ng sá» codec, tá»c Äá» khung hÃ¬nh (FPS) vÃ  kiá»m thá»­ video Äáº§u ra mÃ´ hÃ¬nh CV.",
+    "usage_notes": "LuÃ´n cáº­p nháº­t phiÃªn báº£n má»i nháº¥t (>= 3.0.21) Äá» vÃ¡ cÃ¡c lá» há»ng xá»­ lÃ½ tá»p media.",
+    "allowed_departments": [
+      "All"
+    ],
+    "tags": [
+      "computer vision",
+      "cv",
+      "vlc",
+      "rtsp",
+      "camera",
+      "video",
+      "stream",
+      "player"
+    ],
+    "alternative_app_slugs": [],
+    "homepage_url": "https://www.videolan.org/vlc/",
+    "created_at": "2026-12-21T01:49:57.509796",
+    "updated_at": "2026-12-21T01:49:57.509797",
+    "versions": [
+      {
+        "version_constraint": ">= 3.0.21",
+        "os_platform": "windows",
+        "sha256_hash": "c5d6e7f8091a2b3c4d5e6f708192a3b4c5d6e73021",
+        "publisher_signature": "CN=VideoLAN, O=VideoLAN, C=FR",
+        "deploy_method": "intune",
+        "install_command": "winget install --id VideoLAN.VLC --exact --silent",
+        "install_checklist": [
+          "CÃ i Äáº·t qua Software Center / Winget vÃ  xÃ¡c minh chá»¯ kÃ½ sá» VideoLAN."
+        ],
+        "security_configs": [
+          "Táº¯t tá»± Äá»ng táº£i metadata áº£nh bÃ¬a qua máº¡ng khi má» tá»p video ná»i bá»."
+        ],
+        "id": "90358de8-de80-4d16-aa13-8adbf257d1b2",
+        "app_id": "691bc4d0-a7da-4ad6-9e46-8a23a75d34bd",
+        "created_at": "2026-12-21T01:49:57.510475"
+      }
+    ],
+    "policy_mappings": [
+      {
+        "id": "1bb5b937-6a8d-4687-b250-42379f22aa49",
+        "policy_id": "3beccba2-a498-4be6-9702-60040fe3473b",
+        "policy_code": "IT-OPS-02",
+        "policy_title": "Quy chuáº©n Triá»n khai, CÃ i Äáº·t & Kiá»m tra TÃ­nh toÃ n váº¹n GÃ³i pháº§n má»m (Deployment SOP)",
+        "section_ref": "Äiá»u 1.1",
+        "requirement_summary": "Kiá»m tra chá»¯ kÃ½ sá» VideoLAN vÃ  duy trÃ¬ báº£n vÃ¡ má»i nháº¥t.",
+        "is_mandatory": true
+      }
+    ]
+  },
+  {
+    "id": "69d9d73c-29eb-460f-a151-a5c8da3a4eb2",
+    "name": "Visual Studio Build Tools (MSVC)",
+    "slug": "visual-studio-build-tools",
+    "vendor": "Microsoft Corporation",
+    "category": "Computer Vision - Build & C++",
+    "status": "approved",
+    "risk_level": "low",
+    "license_type": "Free (with valid VS/Open-Source build terms)",
+    "description": "Bá» trÃ¬nh biÃªn dá»ch C++ MSVC vÃ  Windows SDK báº¯t buá»c cho CUDA nvcc, PyTorch C++ extensions, OpenCV C++ vÃ  cÃ¡c gÃ³i wheel AI trÃªn Windows.",
+    "usage_notes": "Chá» chá»n workload 'Desktop development with C++' Äá» tiáº¿t kiá»m dung lÆ°á»£ng á» ÄÄ©a. YÃªu cáº§u quyá»n triá»n khai cá»§a IT Ops khi cÃ i Äáº·t láº§n Äáº§u.",
+    "allowed_departments": [
+      "AI / Computer Vision",
+      "Engineering",
+      "R&D"
+    ],
+    "tags": [
+      "computer vision",
+      "cv",
+      "msvc",
+      "c++",
+      "visual studio",
+      "build tools",
+      "cuda",
+      "windows sdk"
+    ],
+    "alternative_app_slugs": [],
+    "homepage_url": "https://visualstudio.microsoft.com/downloads/#build-tools-for-visual-studio-2022",
+    "created_at": "2026-12-21T01:49:57.505728",
+    "updated_at": "2026-12-21T01:49:57.505729",
+    "versions": [
+      {
+        "version_constraint": ">= 2022 (17.10+)",
+        "os_platform": "windows",
+        "sha256_hash": "5e6f708192a3b4c5d6e7f8091a2b3c4d5e6f708192a3b4c5d6e71710",
+        "publisher_signature": "CN=Microsoft Corporation",
+        "deploy_method": "intune",
+        "install_command": "winget install --id Microsoft.VisualStudio.2022.BuildTools --override \"--quiet --add Microsoft.VisualStudio.Workload.VCTools --includeRecommended\"",
+        "install_checklist": [
+          "Triá»n khai qua Intune hoáº·c IT Ops (cáº§n quyá»n há» thá»ng cho Windows SDK).",
+          "Äáº£m báº£o phiÃªn báº£n MSVC náº±m trong danh sÃ¡ch há» trá»£ cá»§a CUDA Toolkit Äang dÃ¹ng."
+        ],
+        "security_configs": [
+          "Báº­t cáº­p nháº­t báº£o máº­t Äá»nh ká»³ cho Windows SDK vÃ  MSVC runtime qua Windows Update / WSUS."
+        ],
+        "id": "0838dda1-1b24-495c-98b7-fcbfd365a784",
+        "app_id": "69d9d73c-29eb-460f-a151-a5c8da3a4eb2",
+        "created_at": "2026-12-21T01:49:57.506470"
+      }
+    ],
+    "policy_mappings": [
+      {
+        "id": "a46b649d-ad09-4708-8034-ebb1731cd30d",
+        "policy_id": "cb1cfbbf-2763-4e35-83bd-28df018f94f2",
+        "policy_code": "IT-CV-05",
+        "policy_title": "Ná»i quy Triá»n khai CÃ´ng cá»¥ Computer Vision, GPU/CUDA & Báº£o máº­t Dá»¯ liá»u HÃ¬nh áº£nh",
+        "section_ref": "Äiá»u 2.2",
+        "requirement_summary": "Kiá»m tra tÆ°Æ¡ng thÃ­ch phiÃªn báº£n MSVC vá»i CUDA Toolkit trÃªn Windows.",
+        "is_mandatory": true
+      },
+      {
+        "id": "7182d2f1-a114-4360-9700-5deef563a459",
+        "policy_id": "3beccba2-a498-4be6-9702-60040fe3473b",
+        "policy_code": "IT-OPS-02",
+        "policy_title": "Quy chuáº©n Triá»n khai, CÃ i Äáº·t & Kiá»m tra TÃ­nh toÃ n váº¹n GÃ³i pháº§n má»m (Deployment SOP)",
+        "section_ref": "Äiá»u 1.2",
+        "requirement_summary": "Triá»n khai qua Intune/IT Ops do yÃªu cáº§u quyá»n Administrator.",
+        "is_mandatory": true
+      }
+    ]
+  },
+  {
+    "id": "4b6bcd60-03f4-45c5-919f-f3f213565bf5",
+    "name": "Visual Studio Code",
+    "slug": "visual-studio-code",
+    "vendor": "Microsoft Corporation",
+    "category": "IDE & Code Editor",
+    "status": "approved",
+    "risk_level": "low",
+    "license_type": "Free / MIT",
+    "description": "TrÃ¬nh soáº¡n tháº£o mÃ£ nguá»n chuáº©n cho Äá»i ngÅ© phÃ¡t triá»n pháº§n má»m, há» trá»£ Äa ná»n táº£ng vÃ  tÃ­ch há»£p Git.",
+    "usage_notes": "Chá» cÃ i Äáº·t extension tá»« nhÃ  phÃ¡t hÃ nh ÄÃ£ xÃ¡c minh (Verified Publisher). KhÃ´ng ÄÄng nháº­p Settings Sync báº±ng tÃ i khoáº£n GitHub cÃ¡ nhÃ¢n náº¿u chá»©a snippet ná»i bá».",
+    "allowed_departments": [
+      "All"
+    ],
+    "tags": [
+      "ide",
+      "code",
+      "editor",
+      "vscode",
+      "lap trinh",
+      "developer",
+      "git"
+    ],
+    "alternative_app_slugs": [],
+    "homepage_url": "https://code.visualstudio.com",
+    "created_at": "2026-12-21T01:25:13.976689",
+    "updated_at": "2026-12-21T01:25:13.976690",
+    "versions": [
+      {
+        "version_constraint": ">= 1.95.0",
+        "os_platform": "macos",
+        "sha256_hash": "3c59dc048e8850243be8079a5c74d07910a6d83961dd3c1ac88b59b2dc327bb1",
+        "publisher_signature": "Developer ID Application: Microsoft Corporation (UBF8T346G9)",
+        "deploy_method": "jamf",
+        "install_command": "brew install --cask visual-studio-code",
+        "install_checklist": [
+          "Triá»n khai qua Jamf Self Service hoáº·c Homebrew Cask ÄÃ£ duyá»t.",
+          "XÃ¡c minh Apple Notarization há»£p lá»."
+        ],
+        "security_configs": [
+          "Táº¯t Telemetry vÃ  báº­t Workspace Trust."
+        ],
+        "id": "a8d4cdd0-3ebc-402e-9ac5-0d2336bdd949",
+        "app_id": "4b6bcd60-03f4-45c5-919f-f3f213565bf5",
+        "created_at": "2026-12-21T01:25:13.978578"
+      },
+      {
+        "version_constraint": ">= 1.95.0",
+        "os_platform": "windows",
+        "sha256_hash": "8f434346648f6b96df89dda901c5176b10a6d83961dd3c1ac88b59b2dc327aa4",
+        "publisher_signature": "CN=Microsoft Corporation, O=Microsoft Corporation, L=Redmond, S=Washington, C=US",
+        "deploy_method": "intune",
+        "install_command": "winget install --id Microsoft.VisualStudioCode --exact --silent --scope user",
+        "install_checklist": [
+          "CÃ i Äáº·t báº£n User Installer qua Software Center / Winget (khÃ´ng cáº§n quyá»n Local Admin).",
+          "XÃ¡c minh chá»¯ kÃ½ sá» Microsoft Corporation trÆ°á»c khi khá»i cháº¡y.",
+          "Cáº¥u hÃ¬nh Git user.email báº±ng email cÃ´ng ty."
+        ],
+        "security_configs": [
+          "Äáº·t telemetry.telemetryLevel = off trong settings.json.",
+          "Báº­t Workspace Trust (security.workspace.trust.enabled = true).",
+          "Chá» cÃ i extension tá»« Verified Publisher."
+        ],
+        "id": "75bfb512-dc76-4da7-8b75-e35201f51707",
+        "app_id": "4b6bcd60-03f4-45c5-919f-f3f213565bf5",
+        "created_at": "2026-12-21T01:25:13.978574"
+      }
+    ],
+    "policy_mappings": [
+      {
+        "id": "c0f7dcb0-b9d2-4ad1-875f-eabc7b2f835c",
+        "policy_id": "3beccba2-a498-4be6-9702-60040fe3473b",
+        "policy_code": "IT-OPS-02",
+        "policy_title": "Quy chuáº©n Triá»n khai, CÃ i Äáº·t & Kiá»m tra TÃ­nh toÃ n váº¹n GÃ³i pháº§n má»m (Deployment SOP)",
+        "section_ref": "Äiá»u 1.1",
+        "requirement_summary": "Kiá»m tra chá»¯ kÃ½ sá» Microsoft vÃ  SHA-256 trÆ°á»c khi ÄÃ³ng gÃ³i Intune/Jamf.",
+        "is_mandatory": true
+      }
+    ]
+  },
+  {
+    "id": "c1f48a5f-94d7-4d67-adf5-4e594592c682",
+    "name": "WinRAR",
+    "slug": "winrar",
+    "vendor": "win.rar GmbH",
+    "category": "File Archiver & Utilities",
+    "status": "blocked",
+    "risk_level": "high",
+    "license_type": "Trialware / Paid Commercial",
+    "description": "Pháº§n má»m nÃ©n vÃ  giáº£i nÃ©n tá»p RAR thÆ°Æ¡ng máº¡i. Bá» cáº¥m cÃ i Äáº·t do khÃ´ng cÃ³ giáº¥y phÃ©p doanh nghiá»p vÃ  nhiá»u lá» há»ng thá»±c thi mÃ£ nghiÃªm trá»ng trong cÃ¡c báº£n cÅ©.",
+    "usage_notes": "Bá» Cáº¤M (Blocked). ToÃ n bá» nhÃ¢n viÃªn sá»­ dá»¥ng 7-Zip thay tháº¿.",
+    "allowed_departments": [],
+    "tags": [
+      "rar",
+      "zip",
+      "nen",
+      "giai nen",
+      "winrar",
+      "blocked",
+      "cam"
+    ],
+    "alternative_app_slugs": [
+      "7-zip"
+    ],
+    "homepage_url": "https://www.win-rar.com",
+    "created_at": "2026-12-21T01:25:13.983889",
+    "updated_at": "2026-12-21T01:25:13.983890",
+    "versions": [
+      {
+        "version_constraint": "ALL VERSIONS BLOCKED",
+        "os_platform": "windows",
+        "sha256_hash": "",
+        "publisher_signature": "CN=win.rar GmbH",
+        "deploy_method": "gpo",
+        "install_command": "",
+        "install_checklist": [
+          "Gá»¡ cÃ i Äáº·t WinRAR khá»i thiáº¿t bá» Windows ngay láº­p tá»©c.",
+          "CÃ i Äáº·t 7-Zip (>= 24.08) Äá» thay tháº¿."
+        ],
+        "security_configs": [
+          "Cháº·n tá»p thá»±c thi WinRAR.exe vÃ  Rar.exe qua Windows AppLocker."
+        ],
+        "id": "dfca0658-7bc4-4856-8b2b-624a75896fd2",
+        "app_id": "c1f48a5f-94d7-4d67-adf5-4e594592c682",
+        "created_at": "2026-12-21T01:25:13.984695"
+      }
+    ],
+    "policy_mappings": [
+      {
+        "id": "1b7c0760-e06d-4296-b1b5-30d0aa1392de",
+        "policy_id": "deb696a4-965f-4c02-a1d6-6e9f34d7530d",
+        "policy_code": "IT-LIC-03",
+        "policy_title": "Quy Äá»nh Báº£n quyá»n Pháº§n má»m, MÃ£ nguá»n má» & Quáº£n lÃ½ Máº­t kháº©u",
+        "section_ref": "Äiá»u 1.1",
+        "requirement_summary": "WinRAR bá» cáº¥m do rá»§i ro báº£n quyá»n thÆ°Æ¡ng máº¡i vÃ  lá» há»ng báº£o máº­t; báº¯t buá»c dÃ¹ng 7-Zip.",
+        "is_mandatory": true
+      },
+      {
+        "id": "920198e0-64ff-4b3d-9181-d9165ffc41ce",
+        "policy_id": "75c3d084-cd8b-4333-8c97-395922c49175",
+        "policy_code": "IT-SEC-01",
+        "policy_title": "ChÃ­nh sÃ¡ch Quáº£n lÃ½ Danh má»¥c Pháº§n má»m Whitelist & Kiá»m soÃ¡t CÃ i Äáº·t",
+        "section_ref": "Äiá»u 2.2",
+        "requirement_summary": "Gá»¡ bá» trong vÃ²ng 24 giá» náº¿u phÃ¡t hiá»n trÃªn thiáº¿t bá» cÃ´ng ty.",
+        "is_mandatory": true
+      }
+    ]
+  },
+  {
+    "id": "69bfbcdf-b94f-4e91-b4aa-cda7c8adf812",
+    "name": "X-AnyLabeling",
+    "slug": "x-anylabeling",
+    "vendor": "CVHub Open Source",
+    "category": "Computer Vision - Annotation & Labeling",
+    "status": "conditional",
+    "risk_level": "medium",
+    "license_type": "Open Source (GPL-3.0)",
+    "description": "á»¨ng dá»¥ng desktop gÃ¡n nhÃ£n áº£nh tÃ­ch há»£p sáºµn tá»± Äá»ng gÃ¡n nhÃ£n báº±ng AI cá»¥c bá» (Segment Anything/SAM, YOLOv8/v11, GroundingDINO qua ONNX Runtime).",
+    "usage_notes": "CÃ³ Äiá»u kiá»n: chá» sá»­ dá»¥ng tá»p trá»ng sá» ONNX ÄÃ£ ÄÆ°á»£c kiá»m duyá»t trong kho ná»i bá», khÃ´ng tá»± Äá»ng táº£i mÃ´ hÃ¬nh tá»« nguá»n khÃ´ng tin cáº­y.",
+    "allowed_departments": [
+      "AI / Computer Vision",
+      "R&D"
+    ],
+    "tags": [
+      "computer vision",
+      "cv",
+      "anylabeling",
+      "labelme",
+      "sam",
+      "yolo",
+      "auto labeling",
+      "gan nhan",
+      "desktop"
+    ],
+    "alternative_app_slugs": [
+      "cvat-self-hosted",
+      "label-studio"
+    ],
+    "homepage_url": "https://github.com/CVHub520/X-AnyLabeling",
+    "created_at": "2026-12-21T01:49:57.507306",
+    "updated_at": "2026-12-21T01:49:57.507307",
+    "versions": [
+      {
+        "version_constraint": ">= 2.4.0",
+        "os_platform": "windows",
+        "sha256_hash": "8192a3b4c5d6e7f8091a2b3c4d5e6f708192a3b4c5d6e72400",
+        "publisher_signature": "GitHub CVHub520 Release (Internal Verified)",
+        "deploy_method": "self_service",
+        "install_command": "pip install x-anylabeling-cpu",
+        "install_checklist": [
+          "Táº£i báº£n ÄÃ³ng gÃ³i hoáº·c cÃ i qua mÃ´i trÆ°á»ng Miniforge ná»i bá».",
+          "ChÃ©p sáºµn tá»p trá»ng sá» ONNX (SAM/YOLO) tá»« kho model ná»i bá» vÃ o thÆ° má»¥c `xanylabeling_data/models`."
+        ],
+        "security_configs": [
+          "Cháº¡y á» cháº¿ Äá» offline khi gÃ¡n nhÃ£n bá» dá»¯ liá»u nháº¡y cáº£m.",
+          "KhÃ´ng lÆ°u dá»± Ã¡n gÃ¡n nhÃ£n trÃªn á» ÄÄ©a chia sáº» cÃ´ng cá»ng khÃ´ng mÃ£ hÃ³a."
+        ],
+        "id": "b8518994-fb82-46de-8af1-f745830fae83",
+        "app_id": "69bfbcdf-b94f-4e91-b4aa-cda7c8adf812",
+        "created_at": "2026-12-21T01:49:57.508037"
+      }
+    ],
+    "policy_mappings": [
+      {
+        "id": "86da0250-7bb7-484a-a580-e19899bbed1d",
+        "policy_id": "cb1cfbbf-2763-4e35-83bd-28df018f94f2",
+        "policy_code": "IT-CV-05",
+        "policy_title": "Ná»i quy Triá»n khai CÃ´ng cá»¥ Computer Vision, GPU/CUDA & Báº£o máº­t Dá»¯ liá»u HÃ¬nh áº£nh",
+        "section_ref": "Äiá»u 1.1",
+        "requirement_summary": "Sá»­ dá»¥ng á» cháº¿ Äá» offline ná»i bá» Äá» gÃ¡n nhÃ£n dá»¯ liá»u hÃ¬nh áº£nh.",
+        "is_mandatory": true
+      },
+      {
+        "id": "0ca46c89-4201-4014-b2f7-0f970ebb9919",
+        "policy_id": "cb1cfbbf-2763-4e35-83bd-28df018f94f2",
+        "policy_code": "IT-CV-05",
+        "policy_title": "Ná»i quy Triá»n khai CÃ´ng cá»¥ Computer Vision, GPU/CUDA & Báº£o máº­t Dá»¯ liá»u HÃ¬nh áº£nh",
+        "section_ref": "Äiá»u 2.1",
+        "requirement_summary": "Chá» náº¡p trá»ng sá» ONNX ÄÃ£ qua kiá»m duyá»t.",
+        "is_mandatory": true
+      }
+    ]
+  }
+]

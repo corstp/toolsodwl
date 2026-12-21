@@ -1,4 +1,7 @@
-// Typed API client for WhatYouCan Backend (FastAPI)
+// Typed API client for WhatYouCan Backend (FastAPI) + Standalone Whitelist-Only Mode
+import { exportStaticDeployment, queryStaticCatalog } from "./staticCatalog";
+
+export const IS_WHITELIST_ONLY = process.env.NEXT_PUBLIC_WHITELIST_ONLY === "true";
 
 export interface AppVersion {
   id: string;
@@ -297,7 +300,10 @@ export const api = {
     }),
 
   // Apps Catalog
-  listApps: (params?: { search?: string; status?: string; os_platform?: string; category?: string }) => {
+  listApps: async (params?: { search?: string; status?: string; os_platform?: string; category?: string }) => {
+    if (IS_WHITELIST_ONLY) {
+      return queryStaticCatalog(params);
+    }
     const qs = new URLSearchParams();
     if (params?.search) qs.set("search", params.search);
     if (params?.status) qs.set("status", params.status);
@@ -318,10 +324,14 @@ export const api = {
   updateApp: (id: string, payload: Record<string, unknown>) =>
     apiFetch<Application>(`/api/apps/${id}`, { method: "PATCH", body: JSON.stringify(payload) }),
   deleteApp: (id: string) => apiFetch<void>(`/api/apps/${id}`, { method: "DELETE" }),
-  exportAppDeployment: (id: string, osPlatform: string, format: string) =>
-    apiFetch<DeploymentExport>(
+  exportAppDeployment: async (id: string, osPlatform: string, format: string) => {
+    if (IS_WHITELIST_ONLY) {
+      return exportStaticDeployment(id, osPlatform, format);
+    }
+    return apiFetch<DeploymentExport>(
       `/api/apps/${id}/export?os_platform=${encodeURIComponent(osPlatform)}&format=${encodeURIComponent(format)}`
-    ),
+    );
+  },
 
   // Policies
   listPolicies: (params?: { status?: string; category?: string; label_type?: string; search?: string }) => {

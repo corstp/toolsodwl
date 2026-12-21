@@ -14,7 +14,7 @@ import {
   ExternalLink,
   Cpu,
 } from "lucide-react";
-import { api, Application, DeploymentExport } from "@/lib/api";
+import { api, Application, DeploymentExport, IS_WHITELIST_ONLY } from "@/lib/api";
 import { RiskBadge, StatusBadge } from "./StatusBadge";
 
 interface Props {
@@ -96,13 +96,15 @@ export function AppDetailModal({ app, onClose }: Props) {
             </p>
           </div>
           <div className="flex items-center gap-2">
-            <Link
-              href={`/copilot?q=${askQuery}`}
-              className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-indigo-600 hover:bg-indigo-500 text-white text-xs font-medium transition"
-            >
-              <Bot className="h-3.5 w-3.5" />
-              Hỏi AI về app này
-            </Link>
+            {!IS_WHITELIST_ONLY && (
+              <Link
+                href={`/copilot?q=${askQuery}`}
+                className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-indigo-600 hover:bg-indigo-500 text-white text-xs font-medium transition"
+              >
+                <Bot className="h-3.5 w-3.5" />
+                Hỏi AI về app này
+              </Link>
+            )}
             <button
               onClick={onClose}
               className="p-1.5 rounded-lg text-slate-400 hover:text-white hover:bg-slate-800"

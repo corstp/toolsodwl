@@ -1,8 +1,8 @@
 "use client";
 
 import { useEffect, useState } from "react";
-import { Plus, Search, ShieldCheck, Sparkles, X } from "lucide-react";
-import { api, Application } from "@/lib/api";
+import { Plus, Search, ShieldCheck, Sparkles, X, Lock } from "lucide-react";
+import { api, Application, IS_WHITELIST_ONLY } from "@/lib/api";
 import { RiskBadge, StatusBadge } from "@/components/StatusBadge";
 import { AppDetailModal } from "@/components/AppDetailModal";
 
@@ -112,13 +112,20 @@ export default function CatalogPage() {
             Tra cứu trạng thái phê duyệt, phiên bản hợp lệ, điều khoản bảo mật và xuất cấu hình triển khai IT Ops.
           </p>
         </div>
-        <button
-          onClick={() => setShowCreate(true)}
-          className="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-indigo-600 hover:bg-indigo-500 text-sm font-semibold text-white cursor-pointer"
-        >
-          <Plus className="h-4 w-4" />
-          Thêm ứng dụng
-        </button>
+        {IS_WHITELIST_ONLY ? (
+          <div className="inline-flex items-center gap-2 px-3.5 py-2 rounded-xl bg-emerald-500/10 border border-emerald-500/30 text-xs font-medium text-emerald-300">
+            <Lock className="h-3.5 w-3.5" />
+            Chỉ hiển thị Danh mục Whitelist · Giới hạn theo IP nội bộ
+          </div>
+        ) : (
+          <button
+            onClick={() => setShowCreate(true)}
+            className="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-indigo-600 hover:bg-indigo-500 text-sm font-semibold text-white cursor-pointer"
+          >
+            <Plus className="h-4 w-4" />
+            Thêm ứng dụng
+          </button>
+        )}
       </div>
 
       {/* Filters */}
